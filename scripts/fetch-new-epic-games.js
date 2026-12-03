@@ -38,6 +38,65 @@ export const evaluateEpicOffer = (el) => {
   return { isValid: true };
 };
 
+export const isMysteryOffer = (el) => {
+  const categories = (el.categories || []).map((c) => c.path);
+  return (
+    categories.includes("freegames/vaulted") ||
+    /^mystery game\b/i.test(el.title || "")
+  );
+};
+
+export const mergeDetectedGames = (dataObjects, detectedFreeGames) => {
+  const newFreeGamesToBeAdded = [];
+
+  for (const freeGame of detectedFreeGames) {
+    const alreadyExists = dataObjects.some((v) => {
+      if (freeGame.mysteryGame) {
+        if (!v.mysteryGame || v.fromDate !== freeGame.fromDate) return false;
+        if (freeGame.slug && v.slug) {
+          return v.slug === freeGame.slug;
+        }
+        return true;
+      }
+
+      return (
+        !v.mysteryGame &&
+        v.title.toLowerCase() === freeGame.title.toLowerCase() &&
+        v.fromDate === freeGame.fromDate
+      );
+    });
+
+    if (!alreadyExists) {
+      newFreeGamesToBeAdded.push(freeGame);
+    }
+  }
+
+  if (newFreeGamesToBeAdded.length === 0) {
+    return {
+      newFreeGamesToBeAdded,
+      removedMysteryCount: 0,
+      updatedDataObjects: dataObjects,
+    };
+  }
+
+  const revealedFromDates = new Set(
+    newFreeGamesToBeAdded
+      .filter((g) => !g.mysteryGame)
+      .map((g) => g.fromDate)
+  );
+
+  const filteredExisting = dataObjects.filter(
+    (v) => !(v.mysteryGame && revealedFromDates.has(v.fromDate))
+  );
+  const removedMysteryCount = dataObjects.length - filteredExisting.length;
+
+  const updatedDataObjects = [...newFreeGamesToBeAdded, ...filteredExisting].sort(
+    (a, b) => new Date(b.fromDate).getTime() - new Date(a.fromDate).getTime()
+  );
+
+  return { newFreeGamesToBeAdded, removedMysteryCount, updatedDataObjects };
+};
+
 export const fetchNewEpicGames = async () => {
   const response = await fetch(
     encodeURI(
@@ -59,7 +118,8 @@ export const fetchNewEpicGames = async () => {
   const detectedFreeGames = [];
 
   for (const el of elements) {
-    if (!el.promotions || el.isCodeRedemptionOnly) continue;
+    const isMystery = isMysteryOffer(el);
+    if (!el.promotions || (el.isCodeRedemptionOnly && !isMystery)) continue;
 
     const currentOffers =
       el.promotions.promotionalOffers?.[0]?.promotionalOffers || [];
@@ -71,6 +131,17 @@ export const fetchNewEpicGames = async () => {
 
     const offer = freeCurrent || freeUpcoming;
     if (offer) {
+      if (isMystery) {
+        detectedFreeGames.push({
+          title: "Mystery Game",
+          fromDate: offer.startDate,
+          untilDate: offer.endDate,
+          mysteryGame: true,
+          ...(el.urlSlug ? { slug: el.urlSlug } : {}),
+        });
+        continue;
+      }
+
       const evaluation = evaluateEpicOffer(el);
       if (!evaluation.isValid) {
         console.log(`Skipping "${el.title}": ${evaluation.reason}`);
@@ -90,28 +161,20 @@ export const fetchNewEpicGames = async () => {
 
   const dataObjects = readJson("../src/data/generated/data-objects.json");
 
-  let newFreeGamesToBeAdded = [];
-
-  for (const freeGame of detectedFreeGames) {
-    const alreadyExists = dataObjects.some(
-      (v) =>
-        v.title.toLowerCase() === freeGame.title.toLowerCase() &&
-        v.fromDate === freeGame.fromDate
-    );
-    if (!alreadyExists) {
-      console.log("New free game:", freeGame);
-      newFreeGamesToBeAdded.push(freeGame);
-    }
-  }
+  const { newFreeGamesToBeAdded, removedMysteryCount, updatedDataObjects } =
+    mergeDetectedGames(dataObjects, detectedFreeGames);
 
   if (newFreeGamesToBeAdded.length === 0) {
     console.log("No new free games found.");
     return;
   }
 
-  const updatedDataObjects = [...newFreeGamesToBeAdded, ...dataObjects].sort(
-    (a, b) => new Date(b.fromDate).getTime() - new Date(a.fromDate).getTime()
-  );
+  for (const freeGame of newFreeGamesToBeAdded) {
+    console.log("New free game:", freeGame);
+  }
+  if (removedMysteryCount > 0) {
+    console.log(`Replaced ${removedMysteryCount} mystery game placeholder(s).`);
+  }
 
   writeJson("../src/data/generated/data-objects.json", updatedDataObjects);
   printSuccess(`added ${newFreeGamesToBeAdded.length} new free games`);

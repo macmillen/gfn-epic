@@ -217,6 +217,12 @@ export const fetchGameIds = async () => {
 
   for (let i = 0; i < dataObjects.length; i++) {
     const item = dataObjects[i];
+
+    // Skip mystery game placeholders
+    if (item.mysteryGame) {
+      continue;
+    }
+
     const gameIdMap = readJson(idMapPath);
 
     // Manual override directly in dataObjects

@@ -10,6 +10,22 @@ export const generateFinalData = () => {
   const oldFinalData = readJson("../src/data/generated/final-data.json");
 
   const result = gameDataObjects.flatMap((data) => {
+    if (data.hidden) {
+      return [];
+    }
+
+    if (data.mysteryGame) {
+      return {
+        title: "Mystery Game",
+        fromDate: data.fromDate,
+        untilDate: data.untilDate,
+        mysteryGame: true,
+        data: {
+          cover: "/mystery-game.png",
+        },
+      };
+    }
+
     const igdbGameData = igdbGameDataMap[gameIdMap[data.title]];
 
     const gfnItem = gfnGames.find((gfnGame) => {
@@ -33,22 +49,6 @@ export const generateFinalData = () => {
       if (!newGfnTitle) {
         console.log("\x1b[36m%s\x1b[0m", `New GFN title: ${gfnItem.title}`);
       }
-    }
-
-    if (data.hidden) {
-      return [];
-    }
-
-    if (data.mysteryGame) {
-      return {
-        title: "Mystery Game",
-        fromDate: data.fromDate,
-        untilDate: data.untilDate,
-        mysteryGame: true,
-        data: {
-          cover: "/mystery-game.png",
-        },
-      };
     }
 
     return {
