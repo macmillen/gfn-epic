@@ -9,12 +9,90 @@
     }
   },
   {
-    "title": "Mystery Game",
+    "title": "Skull and Bones: Deluxe Edition",
     "fromDate": "2026-12-10T16:00:00.000Z",
     "untilDate": "2026-12-17T16:00:00.000Z",
-    "mysteryGame": true,
+    "id": 301749,
     "data": {
-      "cover": "/mystery-game.png"
+      "id": 301749,
+      "cover": "/game-images/301749_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co886u.jpg",
+      "first_release_date": "2024-04-18T00:00:00.000Z",
+      "genres": [
+        "Adventure"
+      ],
+      "name": "Skull and Bones: Deluxe Edition",
+      "summary": "Enter the perilous world of Skull and Bones, a co-op pirate open world action-RPG experience, to become the most infamous pirate kingpin!\n\nDeluxe Edition includes two additional missions plus digital art book and soundtrack.",
+      "age_ratings": [
+        {
+          "id": 175419,
+          "checksum": "9b0d9cc3-82b2-1a89-d3a5-af557aff51ed",
+          "organization": 2,
+          "rating_category": 12,
+          "rating_content_descriptions": [
+            55,
+            52,
+            50
+          ]
+        },
+        {
+          "id": 175415,
+          "checksum": "c58bb9f7-820a-0066-ae3d-5e5677d487f2",
+          "organization": 1,
+          "rating_category": 6,
+          "rating_content_descriptions": [
+            27,
+            3,
+            29,
+            21
+          ]
+        },
+        {
+          "id": 175414,
+          "checksum": "29fe9805-0f70-b9e0-a08a-9c10f4091d86",
+          "organization": 7,
+          "rating_category": 36
+        },
+        {
+          "id": 175418,
+          "checksum": "3b1fcb70-8292-1c73-1f45-b86c9e27c02d",
+          "organization": 5,
+          "rating_category": 26,
+          "rating_content_descriptions": [
+            72
+          ]
+        },
+        {
+          "id": 175417,
+          "checksum": "0669c58b-2b03-d96c-5380-2f182f62bb29",
+          "organization": 6,
+          "rating_category": 32
+        },
+        {
+          "id": 175416,
+          "checksum": "38726893-2a6e-6516-ca8e-c4b472831090",
+          "organization": 3,
+          "rating_category": 16,
+          "rating_content_descriptions": [
+            66,
+            61
+          ]
+        },
+        {
+          "id": 175420,
+          "checksum": "e96754a1-6d1c-d991-999d-8d06bbf00ded",
+          "organization": 4,
+          "rating_category": 21
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://www.xbox.com/en-us/games/store/skull-and-bones-deluxe-edition/9PCC4D4SCTZW"
+        },
+        {
+          "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition"
+        }
+      ]
     }
   },
   {
@@ -6455,7 +6533,7 @@
         "Adventure"
       ],
       "name": "Stalzone",
-      "rating": 82.00612897750696,
+      "rating": 81.94248696174105,
       "summary": "STALZONE is the extraction shooter where you don't have to start over — and the only one with a world worth belonging to. You are invited to explore the Chernobyl Exclusion Zone twisted by anomalies and divided between rival factions whose territories shape the danger around you.",
       "age_ratings": [
         {
@@ -11878,7 +11956,7 @@
         "Arcade"
       ],
       "name": "Make Way",
-      "rating": 79.29824561403508,
+      "rating": 79.23728813559322,
       "summary": "Speed around loops, dart through train crossings, drift around helter skelters, and unleash wacky weaponry in this modern take on classic top-down multiplayer racing games. The twist? You build the track.",
       "age_ratings": [
         {
@@ -54565,7 +54643,7 @@
         "Adventure"
       ],
       "name": "Alien: Isolation",
-      "rating": 85.46496872106553,
+      "rating": 85.46496019570343,
       "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
       "age_ratings": [
         {
@@ -58215,7 +58293,7 @@
         "Adventure"
       ],
       "name": "Alien: Isolation",
-      "rating": 85.46496872106553,
+      "rating": 85.46496019570343,
       "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
       "age_ratings": [
         {
@@ -69794,7 +69872,7 @@
         "Indie"
       ],
       "name": "Celeste",
-      "rating": 89.00507946963134,
+      "rating": 89.00488846182364,
       "summary": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
       "age_ratings": [
         {
@@ -73741,7 +73819,7 @@
         "Indie"
       ],
       "name": "Celeste",
-      "rating": 89.00507946963134,
+      "rating": 89.00488846182364,
       "summary": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
       "age_ratings": [
         {
