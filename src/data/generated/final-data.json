@@ -1,11 +1,148 @@
 [
   {
     "title": "Mystery Game",
-    "fromDate": "2026-12-17T16:00:00.000Z",
-    "untilDate": "2026-12-18T16:00:00.000Z",
+    "fromDate": "2026-12-18T16:00:00.000Z",
+    "untilDate": "2026-12-19T16:00:00.000Z",
     "mysteryGame": true,
     "data": {
       "cover": "/mystery-game.png"
+    }
+  },
+  {
+    "title": "My Time at Sandrock",
+    "fromDate": "2026-12-17T16:00:00.000Z",
+    "untilDate": "2026-12-18T16:00:00.000Z",
+    "gfnUrl": "https://play.geforcenow.com/games?game-id=a998a57e-6345-4a95-bc29-555abe28b484",
+    "id": 140427,
+    "data": {
+      "id": 140427,
+      "cover": "/game-images/140427_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab00.jpg",
+      "alternative_names": [
+        {
+          "id": 185936,
+          "name": "Sandrock.exe"
+        }
+      ],
+      "first_release_date": "2023-11-02T00:00:00.000Z",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "name": "My Time at Sandrock",
+      "rating": 83.61622430716594,
+      "summary": "You'll take the role of a fledgling Builder to Sandrock. It’s up to you and your trusty toolset to gather resources, construct machines, and fix up your workshop into a well-oiled production machine, and save the town from the jaws of economic ruin, as well as a few other unexpected complications.",
+      "age_ratings": [
+        {
+          "id": 158308,
+          "checksum": "55253d3d-02f6-5728-112f-778e2127d1ec",
+          "organization": 7,
+          "rating_category": 34
+        },
+        {
+          "id": 146496,
+          "checksum": "d0e3feb2-6c63-f547-cd6e-8c13891e6a6c",
+          "organization": 1,
+          "rating_category": 4,
+          "rating_content_descriptions": [
+            32,
+            36,
+            1,
+            9,
+            6
+          ]
+        },
+        {
+          "id": 73875,
+          "checksum": "6dab38cf-6070-95cf-8a04-fc96f12e9bb8",
+          "organization": 2,
+          "rating_category": 9,
+          "rating_content_descriptions": [
+            50
+          ]
+        },
+        {
+          "id": 158310,
+          "checksum": "c7741abc-552f-945f-1128-ddd908a21326",
+          "organization": 5,
+          "rating_category": 26,
+          "rating_content_descriptions": [
+            74
+          ]
+        },
+        {
+          "id": 158309,
+          "checksum": "b0fed114-85ab-127a-1836-4c35875f4652",
+          "organization": 6,
+          "rating_category": 28
+        },
+        {
+          "id": 158307,
+          "checksum": "b53b10c0-71f3-1f6d-e532-fd4b1e6f2277",
+          "organization": 4,
+          "rating_category": 19
+        },
+        {
+          "id": 155840,
+          "checksum": "2c6bae22-825a-4938-e006-0e2d2001ddd8",
+          "organization": 3,
+          "rating_category": 14,
+          "rating_content_descriptions": [
+            59,
+            61,
+            65
+          ]
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://www.reddit.com/r/MyTimeAtSandrock"
+        },
+        {
+          "url": "https://www.nintendo.com/store/products/my-time-at-sandrock-switch/"
+        },
+        {
+          "url": "https://store.playstation.com/en-us/concept/10007685"
+        },
+        {
+          "url": "https://www.xbox.com/en-us/games/store/my-time-at-sandrock/9N15RZTXDNPG"
+        },
+        {
+          "url": "https://www.epicgames.com/store/p/my-time-at-sandrock"
+        },
+        {
+          "url": "https://www.gog.com/game/my_time_at_sandrock"
+        },
+        {
+          "url": "https://www.youtube.com/user/PatheaGames"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1084600"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/game/My%20Time%20at%20Sandrock"
+        },
+        {
+          "url": "https://mytimeatsandrock.fandom.com/wiki/My_Time_at_Sandrock"
+        },
+        {
+          "url": "https://twitter.com/MTASandrock"
+        },
+        {
+          "url": "https://www.instagram.com/mtasandrock"
+        },
+        {
+          "url": "https://discord.gg/CUyWt8U"
+        },
+        {
+          "url": "https://sandrock.pathea.net/"
+        },
+        {
+          "url": "https://www.facebook.com/MyTimeAtSandrock"
+        }
+      ]
     }
   },
   {
@@ -91,6 +228,9 @@
         },
         {
           "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition"
+        },
+        {
+          "url": "https://skullandbonesgame.com/digital-artbook"
         }
       ]
     }
@@ -459,7 +599,7 @@
         "Indie"
       ],
       "name": "Flotsam",
-      "rating": 78.13927934304171,
+      "rating": 78.04858778883269,
       "summary": "The premiere floating garbage town survival game! Scavenge whatever debris you can from the ocean's surface and grow your city while doing your best to survive in this colorful post-apocalyptic world.",
       "websites": [
         {
@@ -6158,7 +6298,7 @@
         "Arcade"
       ],
       "name": "Turnip Boy Robs a Bank",
-      "rating": 76.70851629072732,
+      "rating": 76.75211283704209,
       "summary": "Turnip Boy is back! This time he’s teaming up with the fearsome Pickled Gang to plan and execute the weirdest heist of all time. Shake down hostages, steal precious valuables, battle the fuzz, and use wacky tools bought off the dark web to move further into the vaults of the Botanical Bank.",
       "age_ratings": [
         {
@@ -6605,7 +6745,7 @@
         "Adventure"
       ],
       "name": "Nobody Wants to Die",
-      "rating": 75.95257400219552,
+      "rating": 75.95098198937382,
       "summary": "Lose yourself in the dystopian world of New York, 2329; immortality comes at a price that someone has to pay. In this interactive noir story, lead the investigation using advanced technology, as Detective James Karra who risks it all in pursuit of a serial killer targeting the city’s elite.",
       "age_ratings": [
         {
@@ -7285,7 +7425,7 @@
         "Adventure"
       ],
       "name": "Styx: Master of Shadows",
-      "rating": 72.99218794997668,
+      "rating": 72.99395787368235,
       "summary": "Styx: Master of Shadows is an infiltration game with RPG elements taking place in a dark fantasy universe, where you sneak, steal and assassinate your way through as Styx, a Goblin two-centuries of age. Deep inside the vertiginous and multi-layered forsaken Tower of Akenash, where Humans and Elves protect the World-Tree, source of the Amber – a powerful and magical golden sap – is hidden Styx’ chance to understand his true origin... and to make a fortune at the same time.",
       "age_ratings": [
         {
@@ -9069,7 +9209,7 @@
         "Adventure"
       ],
       "name": "Hogwarts Legacy",
-      "rating": 81.71463588019432,
+      "rating": 81.80395749404838,
       "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
       "age_ratings": [
         {
@@ -10187,7 +10327,7 @@
         "Indie"
       ],
       "name": "Five Nights at Freddy's: Into the Pit",
-      "rating": 84.02334160999405,
+      "rating": 83.97025257321866,
       "summary": "Jump into the pit and immerse yourself in a new chapter in the Five Nights at Freddy’s universe. Oswald wishes his town, and his life, weren’t so boring. That all changes when he explores the ball pit in a rundown pizzeria and finds himself in the past. However, Oswald’s deepest desire will have an unexpected cost…\n\nSurvive five nights of terror in this chilling adventure game. Travel between time periods, gather clues, and outrun the threat relentlessly pursuing you. Move swiftly and stay hidden, and you may just survive. But be careful—it’s not just your own life that’s on the line. Oswald’s father and children from the past could all meet their end if you don’t save them.",
       "age_ratings": [
         {
@@ -11021,7 +11161,7 @@
         "Indie"
       ],
       "name": "Eastern Exorcist",
-      "rating": 72.54413148292375,
+      "rating": 71.13111199446182,
       "summary": "The Eastern Exorcist is a stunning 2D side-scrolling action RPG set in a fictitious oriental world with the infestation of vicious demon monsters. Play as a skilled exorcist against chaotic evil to fight your way through the brutal world, and experience unforeseen entanglements of complex beings.",
       "age_ratings": [
         {
@@ -11698,7 +11838,7 @@
         "Indie"
       ],
       "name": "Monument Valley",
-      "rating": 82.96245147853332,
+      "rating": 83.05047652614232,
       "summary": "In Monument Valley, the player leads the player-character princess Ida through mazes of optical illusions and impossible objects, which are referred to as \"sacred geometry\" in-game, as she journeys to be forgiven for something. The game is presented in isometric view, and the player interacts with the environment to find hidden passages as Ida progresses to the map's exit. Each of the ten levels has a different central mechanic. Interactions include moving platforms and pillar animals, and creating bridges. The player is indirectly cued through the game by design elements like color, and directly cued by crow people, who block Ida's path. Critics compared the game's visual style to a vibrant M. C. Escher drawing and Echochrome. The game includes a camera mode where the player can roam the level to compose screenshots. It includes filters à la Instagram.",
       "age_ratings": [
         {
@@ -11826,7 +11966,7 @@
         "Indie"
       ],
       "name": "Machinarium",
-      "rating": 84.72883303293392,
+      "rating": 84.72900241156948,
       "summary": "Machinarium is award-winning independent adventure game developed by the makers of Samorost and Botanicula. A little robot who’s been thrown out to the scrap yard behind the city must return and confront the Black Cap Brotherhood and save his robot-girl friend.",
       "age_ratings": [
         {
@@ -11903,6 +12043,9 @@
           "url": "https://store.epicgames.com/en-US/p/machinarium-5e6c71"
         },
         {
+          "url": "https://store.steampowered.com/app/40700"
+        },
+        {
           "url": "https://bsky.app/profile/amanita-design.net"
         },
         {
@@ -11913,9 +12056,6 @@
         },
         {
           "url": "https://apps.apple.com/app/machinarium/id459189186?platform=iphone"
-        },
-        {
-          "url": "https://store.steampowered.com/app/40700/Machinarium/"
         },
         {
           "url": "https://www.gog.com/game/machinarium_collectors_edition"
@@ -12837,7 +12977,7 @@
         "Indie"
       ],
       "name": "Pilgrims",
-      "rating": 75.34319999077925,
+      "rating": 75.79358553749124,
       "summary": "Roam the land as you please and make new friends, share a laugh with your fellow travellers and help them complete their little stories, your way. How many different solutions can you find?\n\nIt is most enjoyable if you’re into:\n\n- Playfulness: Don’t beat it - play with it! Solve the various tasks using dozens of items and unique characters without being obliged to follow a single designated path.\n\n- Replayability: Packed with 45 achievements, Pilgrims is a game designed to be played through more than just once. Can you collect them all?\n\n- Hand-crafted appeal: Hundreds of unique animations and custom made sound effects result in countless humorous and unexpected outcomes. Try to discover as many as you can!\n\n- Original music: Floex (Machinarium, Samorost 3) is back at it with his mix of live instruments and organic electronics, joined by guests on guitar or clarinet.",
       "age_ratings": [
         {
@@ -13718,7 +13858,7 @@
         "Indie"
       ],
       "name": "The Operator",
-      "rating": 79.15251579186173,
+      "rating": 79.15045894181804,
       "summary": "As an Operator, you will assist FDI's field agents by analyzing evidence on your computer and making deductions. Help them solve impossible cases in this immersive interface game, full of plot twists and mysteries. Everything will be explained, you just have to ████ ██ ██████.",
       "age_ratings": [
         {
@@ -14175,7 +14315,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.47101933423133,
+      "rating": 82.46931497335434,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {
@@ -15315,7 +15455,7 @@
         "Indie"
       ],
       "name": "Chuchel",
-      "rating": 79.04635541853851,
+      "rating": 78.38043126310961,
       "summary": "CHUCHEL is a comedy adventure game from the creators of Machinarium, Botanicula and Samorost. Help Chuchel to chase down the mysterious villain and retrieve his cherished cherry! The reward? A hearty situational humor, wild music and hilarious animations that warm up even the coldest of souls",
       "age_ratings": [
         {
@@ -16188,7 +16328,7 @@
         "Indie"
       ],
       "name": "Mortal Shell",
-      "rating": 72.49232531182602,
+      "rating": 72.48940325239975,
       "summary": "Mortal Shell is a ruthless and deep action-RPG that tests your sanity and resilience in a shattered world. Your adversaries spare no mercy, with survival demanding superior awareness, precision and instincts. Possess lost warriors, track down hidden sanctums of the devout, and face formidable foes.\n\n\"Awakening as an empty vessel, you will enter into a shattered and twisted world where the remains of humanity wither and rot. Implored to do the bidding of the mysterious “Dark Father”, you must traverse this tattered landscape and track down hidden sanctums of devout followers. There, in Mortal Shell’s most hallowed grounds, you must overcome formidable foes and harvest the sacred glands. You won’t be truly alone when the dead litter your path: Scattered across this land are the remnant anima of lost warriors who can be inhabited to gain their unique abilities and knowledge of weapons. The Dark Father is desperate for you to complete your task — but to what end?\n\nDiscover “Shells” to Suit Your Playstyle - The lost remains of defeated warriors are yours to unearth. Awaken these Mortal Shells, occupy their bodies and significantly widen your understanding of different forms of combat. Inhabit a Shell that best fits your style and utilizes their own unique mastery of skills and weapon\nupgrades.\n\nIron Sharpens Iron - Combat is strategic and deliberate. Survival demands superior awareness, precision and instincts. You must commit your sword only when an opportunity opens. Calculate your parries to unleash devastating counterblows.\n\nNon-linear Campaign - Draw your own path across marsh-infested lowlands, through a gargantuan cathedral of obsidian rock, and into an ancient crypt frozen into the crest of a mountain.\n\nDeep Upgrade Paths - The stronger your connection to each Mortal Shell grows, the better you can harness their innate talents. Craft unique upgrades, sharpen your blade with acid, and study dark arcane abilities that imbue your attacks with supernatural devastation.\n\nFace Haunting Foes - Your path is guarded by desperate adversaries, devoted to inscrutable gods. Behold creatures both pitiable and grotesque, but do not let fear halt your journey. Muster your courage and face them down.\n\nDeveloped by AAA Veterans - Mortal Shell has been developed by a coalition of seasoned veterans with an unbridled passion for the soulslike genre.\"",
       "age_ratings": [
         {
@@ -16869,7 +17009,8 @@
       "genres": [
         "Simulator",
         "Strategy",
-        "Turn-based strategy (TBS)"
+        "Turn-based strategy (TBS)",
+        "Tactical"
       ],
       "name": "Humankind",
       "rating": 78.48055222106161,
@@ -17364,7 +17505,7 @@
         "Indie"
       ],
       "name": "Behind the Frame: The Finest Scenery",
-      "rating": 77.37931436032119,
+      "rating": 77.38192992813781,
       "summary": "A narrative-driven puzzle game about collecting, fixing and painting. Enjoy the scenery en route in the world of Behind the Frame, and search for the secrets within. Recollect memories in the time corridor, and savor some beautiful little moments. Combining escape rooms and narrative games, Behind the Frame: The Finest Scenery presents a profoundly interactive storytelling of characters' emotions and plot development. With 360° panorama techniques and an exquisite hand-painted art style, the game takes you into the world of Behind the Frame.",
       "age_ratings": [
         {
@@ -18714,7 +18855,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29352718499595,
+      "rating": 83.2935024734673,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -18832,6 +18973,10 @@
       "cover": "/game-images/164867_small.jpg",
       "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kyk.jpg",
       "alternative_names": [
+        {
+          "id": 306427,
+          "name": "渔帆暗涌"
+        },
         {
           "id": 156687,
           "name": "DREDGE"
@@ -19556,7 +19701,7 @@
         "Adventure"
       ],
       "name": "LEGO Star Wars: The Skywalker Saga",
-      "rating": 81.15063605717653,
+      "rating": 81.15287219652257,
       "summary": "Lego Star Wars: The Skywalker Saga is a third-person action-adventure with an open world hub. Unlike previous Lego games in which players had to advance through the story in a linear order, players can now choose to start the game from any of the main Skywalker Saga episodes and complete them in any order they wish. Each episode has their own hub filled with planets featured prominently in each respective film that can be visited and explored. Each episode will have five story missions each, a total of 45 levels.\n\nCombat has also been revamped, such as lightsaber fights now involving a variety of combos with light attacks, heavy attacks, and Force moves, and blaster characters having an over-the-shoulder camera angle featured in many third-person shooter games.\n\nRandom encounters will also happen in the game's hub. For example, an Imperial Star Destroyer will suddenly jump out of hyperspace and send a fleet of TIE Fighters after the player. Players can choose to engage in dogfights with them or continue onward to progress the story. The game will have more than 200 playable characters, though TT Games has said that number will change.",
       "age_ratings": [
         {
@@ -19683,7 +19828,7 @@
         "Arcade"
       ],
       "name": "Brotato",
-      "rating": 73.66093117528231,
+      "rating": 73.66345509848793,
       "summary": "Brotato is a top-down arena shooter roguelite where you play a potato wielding up to 6 weapons at a time to fight off hordes of aliens.",
       "age_ratings": [
         {
@@ -20238,7 +20383,7 @@
         "Adventure"
       ],
       "name": "Ghostwire: Tokyo",
-      "rating": 76.53172048381353,
+      "rating": 76.18460053404033,
       "summary": "After strange disappearances hit Tokyo's population, it's up to you to uncover the source and purge the city of a strange, new evil. Armed with your own mysterious spectral abilities, you will face down the occult, unravel conspiracy theories and experience urban legends like never before.",
       "age_ratings": [
         {
@@ -20947,7 +21092,7 @@
         "Indie"
       ],
       "name": "The Spirit and the Mouse",
-      "rating": 80.90654209750537,
+      "rating": 80.90097544671286,
       "summary": "Bring kindness and light to the people of Sainte-et-Claire as Lila - a tiny mouse with a big heart! Explore a quaint French village, make electrifying new friends, and do good deeds for those in need in this lush narrative adventure game.",
       "age_ratings": [
         {
@@ -22346,7 +22491,7 @@
         "Arcade"
       ],
       "name": "LumbearJack",
-      "rating": 67.79533972292839,
+      "rating": 67.81719585922706,
       "summary": "Grab your axe and save the environment by chopping and recycling every man-made thing in your path and solving puzzles with your charming animal friends!",
       "age_ratings": [
         {
@@ -23361,6 +23506,9 @@
         },
         {
           "url": "https://www.xbox.com/en-us/games/store/redout-2/9N1JSM763WZG"
+        },
+        {
+          "url": "https://www.gog.com/en/game/redout_2_complete_edition"
         }
       ]
     }
@@ -25342,7 +25490,7 @@
         "Adventure"
       ],
       "name": "Deus Ex: Mankind Divided",
-      "rating": 80.22996033666445,
+      "rating": 80.2532748888544,
       "summary": "Deus Ex: Mankind Divided directly follows the aftermath of the Aug Incident, a day when mechanically augmented citizens all over the world were stripped of control over their minds and bodies, resulting in the deaths of millions of innocents. The year is now 2029, and the golden era of augmentations is over. Mechanically augmented humans have been deemed outcasts and segregated from the rest of society. Crime and acts of terror serve as a thin veil to cover up an overarching conspiracy aimed at controlling the future of mankind…",
       "age_ratings": [
         {
@@ -25836,7 +25984,7 @@
         "Indie"
       ],
       "name": "Super Meat Boy Forever",
-      "rating": 73.25845715029662,
+      "rating": 73.23784271930717,
       "summary": "Meat Boy and Bandage Girl have grown as a couple since 2010. It seems like only yesterday the two love birds were escaping from an exploding laboratory in the sky. Now it’s the current year, and they’ve welcomed their daughter Nugget into the world. Their peaceful days enjoying life as a family came to an abrupt end when Dr. Fetus beat the snot out of them with a rusty shovel, and kidnapped Nugget! Now it’s up to Meat Boy and Bandage Girl to rescue their daughter from a lunatic fetus in a jar that can only be described as an incel version of Tony Stark.\n\n- Super Meat Boy Forever is the sequel to Super Meat Boy! This is a new experience that eclipses the original. Don’t stare directly at it unless you still have your eclipse glasses.\n- 7200 individually handcrafted levels combine dynamically to give you a new challenge every single time you play. Seven thousand two hundred levels. They said we couldn’t do it, but we did. Who’s they? Don’t ask. They don’t like it when you ask.\n- It’s hard, but fair. Nothing in life worth having comes easy. Just ask Dark Soulman.\n- Meat Boy and Bandage Girl can fight back. It’s time to unleash the raw fury of parenthood on their foes just like Liam Neeson in that documentary about his family vacation in Paris.\n- Bigger boss battles than before. Your mind will be blown. Your socks will be blown off. Team Meat is not liable for any of this.\n- Brand new art with stunning detail and resolution. There are a lot of pixels in here. Grab the biggest display you have and watch those dots change color rapidly with gumption. Don’t sit too close though. (If your parents aren’t home you can sit as close as you want we won’t tell, but Team Meat is still not liable for any of this.)\n- A soundtrack composed by Ridiculon so intense that the state of Wyoming has issued a ban on all audio devices capable of playing it out of fear that just a single note will cause the dormant super volcano beneath Yellowstone to erupt ushering in a new age of darkness.\n- Frame by frame artisan crafted in game animations, and animated cutscenes that will make you experience procedurally generated emotions.\n- A story so rich and moving that it makes Citizen Kane look like an unboxing video for a dehumidifier.",
       "age_ratings": [
         {
@@ -26237,7 +26385,7 @@
         "Indie"
       ],
       "name": "Doors: Paradox",
-      "rating": 83.10161833973554,
+      "rating": 77.48881869291358,
       "summary": "A relaxing puzzle escape game! Make your way through a variety of hand-crafted 3D dioramas, look for useful objects, find hidden clues and solve a diversity of fun puzzles! Unravel this mysterious adventure about chaos, order and the surreal.",
       "age_ratings": [
         {
@@ -26742,7 +26890,7 @@
         "Adventure"
       ],
       "name": "A Plague Tale: Innocence",
-      "rating": 80.59853344671725,
+      "rating": 80.59839293340235,
       "summary": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
       "age_ratings": [
         {
@@ -27896,7 +28044,7 @@
         "Adventure"
       ],
       "name": "Ghostwire: Tokyo",
-      "rating": 76.53172048381353,
+      "rating": 76.18460053404033,
       "summary": "After strange disappearances hit Tokyo's population, it's up to you to uncover the source and purge the city of a strange, new evil. Armed with your own mysterious spectral abilities, you will face down the occult, unravel conspiracy theories and experience urban legends like never before.",
       "age_ratings": [
         {
@@ -29415,7 +29563,7 @@
         "Indie"
       ],
       "name": "Turnip Boy Commits Tax Evasion",
-      "rating": 72.68053007939719,
+      "rating": 72.72229992844987,
       "summary": "Avoid paying taxes, solve plantastic puzzles, harvest crops and battle massive beasts all in a journey to tear down a corrupt vegetable government!",
       "age_ratings": [
         {
@@ -29517,6 +29665,9 @@
         },
         {
           "url": "https://en.wikipedia.org/wiki/Turnip_Boy_Commits_Tax_Evasion"
+        },
+        {
+          "url": "https://bsky.app/profile/snoozykazoo.com"
         }
       ]
     }
@@ -29931,7 +30082,7 @@
         "Adventure"
       ],
       "name": "The Evil Within",
-      "rating": 75.03320576951924,
+      "rating": 75.03299808589924,
       "summary": "The Evil Within embodies the meaning of pure survival horror. Highly-crafted environments, horrifying anxiety, and an intricate story are combined to create an immersive world that will bring you to the height of tension. With limited resources at your disposal, you’ll fight for survival and experience profound fear in this perfect blend of horror and action.",
       "age_ratings": [
         {
@@ -31431,7 +31582,7 @@
         "Strategy"
       ],
       "name": "Europa Universalis IV",
-      "rating": 86.19991199593065,
+      "rating": 85.957405796948,
       "summary": "Rule your land and dominate the world with unparalleled freedom, depth and historical accuracy. Write a new history of the world and build an empire for the ages.",
       "age_ratings": [
         {
@@ -31788,6 +31939,10 @@
           "name": "서버드 스틸"
         },
         {
+          "id": 306854,
+          "name": "Impact"
+        },
+        {
           "id": 186087,
           "name": "SeveredSteel.exe"
         }
@@ -31798,7 +31953,7 @@
         "Indie"
       ],
       "name": "Severed Steel",
-      "rating": 77.00162247573782,
+      "rating": 77.00528431394943,
       "summary": "Severed Steel is a stylish and visceral single-player FPS featuring a fluid stunt system, destructible voxel environments, loads of bullet time, a unique one-armed protagonist, and a dark electronic soundtrack.",
       "age_ratings": [
         {
@@ -32163,7 +32318,7 @@
         "Visual Novel"
       ],
       "name": "Murder by Numbers",
-      "rating": 69.5291004958273,
+      "rating": 69.52334557435856,
       "summary": "Solve Pixel Puzzles to find clues. Use those clues to interrogate witnesses. Work your way to the truth...\n\n...and uncover the mystery of Murder by Numbers!",
       "age_ratings": [
         {
@@ -34461,7 +34616,7 @@
         "Adventure"
       ],
       "name": "Dying Light",
-      "rating": 75.78940737556147,
+      "rating": 75.78955427913995,
       "summary": "Dying Light is a first-person, action survival horror game set in a vast and dangerous open world. During the day, players traverse an expansive urban environment overrun by a vicious outbreak, scavenging the world for supplies and crafting weapons to defend against the growing infected population. At night, the hunter becomes the hunted, as the infected become aggressive and more dangerous. Most frightening are the predators which only appear after sundown. Players must use everything in their power to survive until the morning’s first light.",
       "age_ratings": [
         {
@@ -35849,7 +36004,7 @@
         "Indie"
       ],
       "name": "Adios",
-      "rating": 71.16178124890438,
+      "rating": 71.16072453068242,
       "summary": "A pig farmer decides he no longer wants to dispose of bodies for the mob. What follows is a discussion between him and his would-be killer.",
       "age_ratings": [
         {
@@ -36750,7 +36905,7 @@
         "Indie"
       ],
       "name": "Mortal Shell",
-      "rating": 72.49232531182602,
+      "rating": 72.48940325239975,
       "summary": "Mortal Shell is a ruthless and deep action-RPG that tests your sanity and resilience in a shattered world. Your adversaries spare no mercy, with survival demanding superior awareness, precision and instincts. Possess lost warriors, track down hidden sanctums of the devout, and face formidable foes.\n\n\"Awakening as an empty vessel, you will enter into a shattered and twisted world where the remains of humanity wither and rot. Implored to do the bidding of the mysterious “Dark Father”, you must traverse this tattered landscape and track down hidden sanctums of devout followers. There, in Mortal Shell’s most hallowed grounds, you must overcome formidable foes and harvest the sacred glands. You won’t be truly alone when the dead litter your path: Scattered across this land are the remnant anima of lost warriors who can be inhabited to gain their unique abilities and knowledge of weapons. The Dark Father is desperate for you to complete your task — but to what end?\n\nDiscover “Shells” to Suit Your Playstyle - The lost remains of defeated warriors are yours to unearth. Awaken these Mortal Shells, occupy their bodies and significantly widen your understanding of different forms of combat. Inhabit a Shell that best fits your style and utilizes their own unique mastery of skills and weapon\nupgrades.\n\nIron Sharpens Iron - Combat is strategic and deliberate. Survival demands superior awareness, precision and instincts. You must commit your sword only when an opportunity opens. Calculate your parries to unleash devastating counterblows.\n\nNon-linear Campaign - Draw your own path across marsh-infested lowlands, through a gargantuan cathedral of obsidian rock, and into an ancient crypt frozen into the crest of a mountain.\n\nDeep Upgrade Paths - The stronger your connection to each Mortal Shell grows, the better you can harness their innate talents. Craft unique upgrades, sharpen your blade with acid, and study dark arcane abilities that imbue your attacks with supernatural devastation.\n\nFace Haunting Foes - Your path is guarded by desperate adversaries, devoted to inscrutable gods. Behold creatures both pitiable and grotesque, but do not let fear halt your journey. Muster your courage and face them down.\n\nDeveloped by AAA Veterans - Mortal Shell has been developed by a coalition of seasoned veterans with an unbridled passion for the soulslike genre.\"",
       "age_ratings": [
         {
@@ -36858,6 +37013,10 @@
           "name": "서버드 스틸"
         },
         {
+          "id": 306854,
+          "name": "Impact"
+        },
+        {
           "id": 186087,
           "name": "SeveredSteel.exe"
         }
@@ -36868,7 +37027,7 @@
         "Indie"
       ],
       "name": "Severed Steel",
-      "rating": 77.00162247573782,
+      "rating": 77.00528431394943,
       "summary": "Severed Steel is a stylish and visceral single-player FPS featuring a fluid stunt system, destructible voxel environments, loads of bullet time, a unique one-armed protagonist, and a dark electronic soundtrack.",
       "age_ratings": [
         {
@@ -37966,7 +38125,7 @@
         "Adventure"
       ],
       "name": "Wolfenstein: The New Order",
-      "rating": 79.4457124726867,
+      "rating": 79.44551378990103,
       "summary": "Wolfenstein: The New Order is an action-adventure shooter game played from a first-person perspective. It is the semi-sequel to 2009's Wolfenstein, however utilizes very little from the game and drops any direct references to veil or supernatural.\n\nTo progress through the story, the player battle enemies throughout levels. The game utilizes a health system in which players' health is divided into separate sections that regenerate; if an entire section is lost, the player must use a health pack to replenish the missing health. In combat, a cover system can be used as assistance against enemies. The player have the ability to lean around, over, and under cover, which can be used as a tactical advantage during shootouts and stealth levels. The game gives the player a wide variety of weapon options—they can be found on the ground, retrieved from dead enemies, or removed from their stationary position and carried around.",
       "age_ratings": [
         {
@@ -40010,7 +40169,7 @@
         "Indie"
       ],
       "name": "Evoland Legendary Edition",
-      "rating": 81.95310188430801,
+      "rating": 81.96300716411685,
       "summary": "Evoland Legendary Edition is a compilation of:\n\n- Evoland.\n- Evoland II.\n\nEvoland is a journey through the history of action/adventure gaming, allowing you to unlock new technologies, gameplay systems and graphic upgrades as you progress through the game. Inspired by many cult series that have left their mark in the RPG video gaming culture, Evoland takes you from monochrome to full 3D graphics and from active time battles to real time boss fights, all with plenty of humor and references to many classic games.\n\nEvoland 2 graphics style is changing as you travel through time and its gameplay evolves as you move along the storyline. It is also a real RPG at heart, with a deep scenario based on time travel: explore different eras and change the history of the world. But are you sure that the consequences will not make things worse?\n\nFull of humor and references to classic games, the Evoland series brings a truly epic and extraordinary adventure, unlike anything you’ve ever played before!",
       "age_ratings": [
         {
@@ -41057,7 +41216,7 @@
         "Adventure"
       ],
       "name": "Gloomhaven",
-      "rating": 59.9973697331579,
+      "rating": 65.14106675427622,
       "summary": "\"In Gloomhaven, you play as a team of mercenaries on their own personal quests to go conquer a world of gloomy and wicked decadence. Choose your group members wisely, because in the turmoil of battle you can only rely on your wits, skills and spells to fight your way through the putrid dungeons and forgotten ruins. In this rogue-like dungeon-crawling adaptation of the famous board game, you will journey through terrifying randomly generated dungeons, fight against increasingly horrific and powerful foes…or die trying. \"",
       "age_ratings": [
         {
@@ -41840,7 +41999,7 @@
         "Shooter"
       ],
       "name": "Doom 64",
-      "rating": 82.01293628003421,
+      "rating": 81.99745751392268,
       "summary": "Fight against demons in your crusade to hunt down the Mother of Demons and stop Hell's invasion. As the player battle through more than 30 action-packed levels, they have to be on the lookout for enhanced weapons and secrets to help them put an end to the demonic threat.",
       "age_ratings": [
         {
@@ -42885,7 +43044,7 @@
         "Shooter"
       ],
       "name": "Killing Floor 2",
-      "rating": 77.2143903714312,
+      "rating": 77.2149719136685,
       "summary": "In Killing Floor 2 players descend into Europe where the Zed outbreak has quickly spread and gained unstoppable momentum. Just one month after the conclusion of the events in the original Killing Floor, the clones are everywhere and civilization is in disarray; governments have collapsed, and military forces are gone.",
       "age_ratings": [
         {
@@ -43734,7 +43893,7 @@
         "Adventure"
       ],
       "name": "Wolfenstein: The New Order",
-      "rating": 79.4457124726867,
+      "rating": 79.44551378990103,
       "summary": "Wolfenstein: The New Order is an action-adventure shooter game played from a first-person perspective. It is the semi-sequel to 2009's Wolfenstein, however utilizes very little from the game and drops any direct references to veil or supernatural.\n\nTo progress through the story, the player battle enemies throughout levels. The game utilizes a health system in which players' health is divided into separate sections that regenerate; if an entire section is lost, the player must use a health pack to replenish the missing health. In combat, a cover system can be used as assistance against enemies. The player have the ability to lean around, over, and under cover, which can be used as a tactical advantage during shootouts and stealth levels. The game gives the player a wide variety of weapon options—they can be found on the ground, retrieved from dead enemies, or removed from their stationary position and carried around.",
       "age_ratings": [
         {
@@ -43999,7 +44158,7 @@
         "Adventure"
       ],
       "name": "Borderlands 3",
-      "rating": 78.60698715285989,
+      "rating": 78.61812813579999,
       "summary": "Borderlands 3 is a first-person looter shooter set seven years after the events of Borderlands 2. Players select one of four new Vault Hunters and travel across multiple planets to stop Troy and Tyreen Calypso, twin cult leaders seeking to harness the power of alien Vaults scattered throughout the galaxy. The game features procedurally generated weapons, cooperative multiplayer for up to four players, expanded skill trees with multiple action skills per character, and new traversal mechanics including sliding and mantling.",
       "age_ratings": [
         {
@@ -44750,7 +44909,7 @@
         "Indie"
       ],
       "name": "Amnesia: Rebirth",
-      "rating": 78.0249760492006,
+      "rating": 78.01554533803423,
       "summary": "Amnesia: Rebirth is a new descent into darkness from the creators of the iconic Amnesia series. Set in the desolate landscape of the Algerian desert, the game will focus on new character Tasi Trianon as she sets out on a harrowing journey through devastation and despair, personal terror and pain, while exploring the limits of human resilience.",
       "age_ratings": [
         {
@@ -44979,7 +45138,7 @@
         "Tactical"
       ],
       "name": "XCOM 2",
-      "rating": 83.84331419488704,
+      "rating": 83.84324730179961,
       "summary": "XCOM 2 is the sequel to XCOM: Enemy Unknown, the 2012 award-winning strategy game of the year. Earth has changed and is now under alien rule. Facing impossible odds you must rebuild XCOM, and ignite a global resistance to reclaim our world and save humanity.",
       "age_ratings": [
         {
@@ -45927,7 +46086,7 @@
         "Strategy"
       ],
       "name": "Cities: Skylines",
-      "rating": 78.15990295619632,
+      "rating": 78.12263403157996,
       "summary": "Cities: Skylines is a single-player city-building simulation game. Players manage all aspects of a growing city including zoning residential, commercial, and industrial areas, constructing infrastructure such as roads, public transit, and utilities, and balancing budgets through taxation and services. The game features a transport system, modding support through the Steam Workshop, and a progression system that unlocks new buildings and services as the city's population grows.",
       "age_ratings": [
         {
@@ -47966,7 +48125,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29352718499595,
+      "rating": 83.2935024734673,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -50924,7 +51083,7 @@
         "Strategy"
       ],
       "name": "Europa Universalis IV",
-      "rating": 86.19991199593065,
+      "rating": 85.957405796948,
       "summary": "Rule your land and dominate the world with unparalleled freedom, depth and historical accuracy. Write a new history of the world and build an empire for the ages.",
       "age_ratings": [
         {
@@ -52300,7 +52459,7 @@
         "Adventure"
       ],
       "name": "A Plague Tale: Innocence",
-      "rating": 80.59853344671725,
+      "rating": 80.59839293340235,
       "summary": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
       "age_ratings": [
         {
@@ -53834,7 +53993,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29352718499595,
+      "rating": 83.2935024734673,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -54233,7 +54392,7 @@
         "Sport"
       ],
       "name": "NBA 2K21",
-      "rating": 74.27567326267852,
+      "rating": 74.27457964870703,
       "summary": "With exciting improvements upon its best-in-class gameplay, competitive and community online features, and deep, varied game modes, NBA 2K21 offers one-of-a-kind immersion into all facets of NBA basketball and culture - where Everything is Game. In NBA 2K21, new, old, and returning ballers alike will find exciting game modes that offer a variety of basketball experiences.",
       "age_ratings": [
         {
@@ -56777,7 +56936,7 @@
         "Adventure"
       ],
       "name": "Star Wars Battlefront II",
-      "rating": 71.12939613915108,
+      "rating": 71.07627235889274,
       "summary": "Star Wars Battlefront II is a first- and third-person shooter set across all three eras of the Star Wars saga. Players engage in large-scale ground and space battles using class-based soldiers, reinforcements, vehicles, and iconic heroes or villains from the franchise. Multiplayer modes span maps drawn from locations across the films, while a single-player campaign follows an original story set between Return of the Jedi and The Force Awakens. The game launched in 2017 amid a major loot box controversy that led to the removal of microtransactions and a complete overhaul of its progression system, after which it received years of free content updates that substantially expanded its offerings.",
       "age_ratings": [
         {
@@ -58047,7 +58206,7 @@
         "Strategy"
       ],
       "name": "Tropico 5",
-      "rating": 72.91227274420001,
+      "rating": 72.80505234613753,
       "summary": "Return to the remote island nation of Tropico in the next installment of the critically acclaimed and hugely popular 'dictator sim' series. Expand your Dynasty's reign from the early colonial period to beyond the 21st Century, facing an all-new set of challenges, including advanced trading mechanics, technology and scientific research, exploration and for the first time in Tropico history – cooperative and competitive multiplayer for up to 4 players.",
       "age_ratings": [
         {
@@ -58167,7 +58326,7 @@
         "Adventure"
       ],
       "name": "Metro 2033 Redux",
-      "rating": 79.15015435990315,
+      "rating": 79.1498868254535,
       "summary": "Metro 2033 Redux is the definitive version of the cult classic Metro 2033, rebuilt in the latest and greatest iteration of the 4A Engine for Next Gen. Fans of the original game will find the unique world of Metro transformed with incredible lighting, physics and dynamic weather effects. Newcomers will get the chance to experience one of the finest story-driven shooters of all time; an epic adventure combining gripping survival horror, exploration and tactical combat and stealth.\n\nAll the gameplay improvements and features from the acclaimed sequel Metro: Last Light have been transferred to Metro 2033 Redux – superior AI, controls, animation, weapon handling and many more – to create a thrilling experience for newcomers and veterans alike. With two unique play-styles, and the legendary Ranger Mode included, Metro 2033 Redux offers hours of AAA gameplay for an incredible price.",
       "age_ratings": [
         {
@@ -58794,7 +58953,7 @@
         "Strategy"
       ],
       "name": "Cities: Skylines",
-      "rating": 78.15990295619632,
+      "rating": 78.12263403157996,
       "summary": "Cities: Skylines is a single-player city-building simulation game. Players manage all aspects of a growing city including zoning residential, commercial, and industrial areas, constructing infrastructure such as roads, public transit, and utilities, and balancing budgets through taxation and services. The game features a transport system, modding support through the Steam Workshop, and a progression system that unlocks new buildings and services as the city's population grows.",
       "age_ratings": [
         {
@@ -58894,7 +59053,7 @@
         "Indie"
       ],
       "name": "Pillars of Eternity",
-      "rating": 80.76694462882585,
+      "rating": 80.7671201144419,
       "summary": "Prepare to be enchanted by a world where the choices you make and the paths you choose shape your destiny. Recapture the deep sense of exploration, the joy of a pulsating adventure, and the thrill of leading your own band of companions across a new fantasy realm and into the depths of monster-infested dungeons in search of lost treasures and ancient mysteries.\n\nSo gather your party, venture forth, and embrace adventure as you delve into a realm of wonder, nostalgia, and the excitement of classic RPGs with Obsidian’s Pillars of Eternity!",
       "age_ratings": [
         {
@@ -60872,7 +61031,7 @@
         "Adventure"
       ],
       "name": "Watch Dogs 2",
-      "rating": 78.86062544535011,
+      "rating": 78.86056131146802,
       "summary": "Explore a massive and dynamic open world offering an incredible variety of gameplay possibilities. Hack your way through traffic while you engage in dangerous car chases through the winding streets of San Francisco, traverse the rooftops of the colorful and vibrant neighborhoods of Oakland, and infiltrate the cutting-edge offices of Silicon Valley companies. There are many secrets to uncover in the birthplace of the tech revolution.",
       "age_ratings": [
         {
@@ -61432,7 +61591,7 @@
         "Indie"
       ],
       "name": "Into the Breach",
-      "rating": 86.22822905203307,
+      "rating": 86.22885922517725,
       "summary": "The remnants of human civilization are threatened by gigantic creatures breeding beneath the earth. You must control powerful mechs from the future to hold off this alien threat. Each attempt to save the world presents a new randomly generated challenge in this turn-based strategy game from the makers of FTL.",
       "age_ratings": [
         {
@@ -63527,7 +63686,7 @@
         "Shooter"
       ],
       "name": "Killing Floor 2",
-      "rating": 77.2143903714312,
+      "rating": 77.2149719136685,
       "summary": "In Killing Floor 2 players descend into Europe where the Zed outbreak has quickly spread and gained unstoppable momentum. Just one month after the conclusion of the events in the original Killing Floor, the clones are everywhere and civilization is in disarray; governments have collapsed, and military forces are gone.",
       "age_ratings": [
         {
@@ -64007,7 +64166,7 @@
         "Indie"
       ],
       "name": "AER: Memories of Old",
-      "rating": 66.36618061793361,
+      "rating": 66.36840847228567,
       "summary": "Transform into a bird and fly to explore and experience a vibrant world of floating islands in the sky. Venture down into lost ancient ruins where each step leads you closer to the end of the world.\n\nAER puts you in the shoes of Auk, a magical shape-shifting girl who can transform between human and bird.",
       "age_ratings": [
         {
@@ -64448,7 +64607,7 @@
         "Arcade"
       ],
       "name": "Overcooked!",
-      "rating": 81.72394089389212,
+      "rating": 81.72377604577787,
       "summary": "Overcooked! is a co-op cooking game for 1-4 players. Working as a team, you and your fellow chefs must prepare, cook and serve up a variety of tasty orders before the baying customers storm out. Take part in an epic journey across the Onion Kingdom and tackle an increasingly challenging and bizarre gauntlet of kitchens which will push your skills of co-operation and co-ordination to the very limits.",
       "age_ratings": [
         {
@@ -64669,7 +64828,7 @@
         "Turn-based strategy (TBS)"
       ],
       "name": "Sid Meier's Civilization VI",
-      "rating": 83.64869372090877,
+      "rating": 83.65103716199002,
       "summary": "Civilization VI is a 4X turn-based strategy game in which players guide a civilization from its founding as a small settlement through multiple eras of development. Players explore a procedurally generated map, found cities, research technologies, develop culture, engage in diplomacy, and compete against AI or human opponents to achieve victory through military dominance, scientific advancement, cultural influence, religious conversion, or diplomatic consensus. A key design change from its predecessor is the \"unstacking\" of cities, requiring players to place districts on surrounding tiles rather than stacking all improvements in the city center, making terrain and geography central to strategic planning. The game received two major expansions, Rise and Fall and Gathering Storm, which introduced mechanics like city loyalty, golden/dark ages, climate change, and natural disasters. It was succeeded by Civilization VII in 2025.",
       "age_ratings": [
         {
@@ -64843,7 +65002,7 @@
         "Adventure"
       ],
       "name": "Grand Theft Auto V",
-      "rating": 88.84123045916515,
+      "rating": 88.84039853502092,
       "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
       "age_ratings": [
         {
@@ -65216,7 +65375,7 @@
         "Indie"
       ],
       "name": "Amnesia: The Dark Descent",
-      "rating": 83.41591990519524,
+      "rating": 83.41576830800356,
       "summary": "Amnesia: The Dark Descent is a survival horror video game by Frictional Games. The game features a protagonist named Daniel exploring a dark and foreboding castle, while trying to maintain his sanity by avoiding monsters and other terrifying obstructions. The game was critically well received.",
       "age_ratings": [
         {
@@ -66691,7 +66850,7 @@
         "Indie"
       ],
       "name": "The Stanley Parable",
-      "rating": 86.14737692182929,
+      "rating": 86.12355664334908,
       "summary": "A first-person exploration game built around branching narrative choices and an omniscient narrator who reacts to the player's decisions. Players navigate an office environment, choosing whether to follow or defy the narrator's directions, with each choice leading to different story paths and endings. Originally released as a Half-Life 2 mod in 2011, it was remade as a standalone title in 2013 and later expanded with The Stanley Parable: Ultra Deluxe in 2022, which added new routes, environments, and endings across additional platforms.",
       "age_ratings": [
         {
@@ -66764,7 +66923,7 @@
         "Adventure"
       ],
       "name": "Watch Dogs",
-      "rating": 77.10003352440093,
+      "rating": 77.10000757855633,
       "summary": "Set in Chicago, where a central network of computers connects everyone and everything, Watch Dogs explores the impact of technology within our society. Using the city as your weapon, you will embark on a personal mission to inflict your own brand of justice. Chicago's overarching network is known as the Central Operating System (ctOS), and it controls almost all of the city's technology and information - including key data on all of the city's residents.",
       "age_ratings": [
         {
@@ -67032,7 +67191,7 @@
         "Indie"
       ],
       "name": "A Short Hike",
-      "rating": 75.38687518722924,
+      "rating": 75.38676340709628,
       "summary": "A Short Hike is an exploration adventure game set in Hawk Peak Provincial Park. Players control Claire, a young bird who sets out to reach the summit of Hawk Peak while waiting for an important phone call.\n\nThe game allows players to climb, glide and explore the park at their own pace, meeting other visitors, completing small tasks and collecting items that improve Claire’s movement.",
       "age_ratings": [
         {
@@ -67691,7 +67850,7 @@
         "Adventure"
       ],
       "name": "Assassin's Creed Syndicate",
-      "rating": 73.30268626902236,
+      "rating": 73.30064740212316,
       "summary": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victorian London using parkour, carriages, a rope launcher, and gang warfare mechanics. The city is divided into boroughs that players liberate from enemy control by completing missions and building their own street gang, the Rooks. Weapons include brass knuckles, revolvers, cane-swords, and kukri knives, all of which can be upgraded.",
       "age_ratings": [
         {
@@ -70121,7 +70280,7 @@
         "Indie"
       ],
       "name": "Little Inferno",
-      "rating": 69.40133268232634,
+      "rating": 69.33244449717094,
       "summary": "Congratulations on your new Little Inferno Entertainment Fireplace! Throw your toys into your fire, and play with them as they burn. Stay warm in there. It's getting cold outside! Burn flaming logs, screaming robots, credit cards, batteries, exploding fish, unstable nuclear devices, and tiny galaxies. An adventure that takes place almost entirely in front of a fireplace - about looking up up up out of the chimney, and the cold world just on the other side of the wall.",
       "age_ratings": [
         {
@@ -70468,7 +70627,7 @@
         "Indie"
       ],
       "name": "Into the Breach",
-      "rating": 86.22822905203307,
+      "rating": 86.22885922517725,
       "summary": "The remnants of human civilization are threatened by gigantic creatures breeding beneath the earth. You must control powerful mechs from the future to hold off this alien threat. Each attempt to save the world presents a new randomly generated challenge in this turn-based strategy game from the makers of FTL.",
       "age_ratings": [
         {
@@ -70725,7 +70884,7 @@
         "Adventure"
       ],
       "name": "The Wolf Among Us",
-      "rating": 81.41163603106563,
+      "rating": 81.41267595027453,
       "summary": "The Wolf Among Us is a five-episode series from the creators of the 2012 Game of the Year: The Walking Dead. Based on Fables (DC Comics/Vertigo), an award-winning comic book series, it is an often violent, mature and hard-boiled thriller where the characters and creatures of myth, lore and legend are real and exist in our world. As Bigby Wolf - The Big Bad Wolf in human form - you will discover that the brutal, bloody murder of a Fable is just a taste of things to come, in a game series where your every decision can have enormous consequences.",
       "age_ratings": [
         {
@@ -72644,7 +72803,7 @@
         "Adventure"
       ],
       "name": "Metro 2033 Redux",
-      "rating": 79.15015435990315,
+      "rating": 79.1498868254535,
       "summary": "Metro 2033 Redux is the definitive version of the cult classic Metro 2033, rebuilt in the latest and greatest iteration of the 4A Engine for Next Gen. Fans of the original game will find the unique world of Metro transformed with incredible lighting, physics and dynamic weather effects. Newcomers will get the chance to experience one of the finest story-driven shooters of all time; an epic adventure combining gripping survival horror, exploration and tactical combat and stealth.\n\nAll the gameplay improvements and features from the acclaimed sequel Metro: Last Light have been transferred to Metro 2033 Redux – superior AI, controls, animation, weapon handling and many more – to create a thrilling experience for newcomers and veterans alike. With two unique play-styles, and the legendary Ranger Mode included, Metro 2033 Redux offers hours of AAA gameplay for an incredible price.",
       "age_ratings": [
         {
@@ -72998,7 +73157,7 @@
         "Adventure"
       ],
       "name": "Batman: Arkham Knight",
-      "rating": 88.32592465786814,
+      "rating": 88.32592942155384,
       "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
       "age_ratings": [
         {
@@ -73150,7 +73309,7 @@
         "Adventure"
       ],
       "name": "LEGO Batman: The Videogame",
-      "rating": 74.5692950927915,
+      "rating": 74.55813272671449,
       "summary": "The fun of LEGO, the drama of Batman and the uniqueness of the combination makes for a comical and exciting adventure in LEGO Batman: The Videogame. Play as Batman and his sidekick Robin as you build, drive, swing and fight your way through Gotham City capturing escaped villains including The Joker, Penguin, Scarecrow and more. Then, jump into the story from the other side and play as Batman's foes! Enjoy the power you wield and battle Batman while spreading chaos throughout the city. There is no rest for the good (or evil!).",
       "age_ratings": [
         {
@@ -74654,7 +74813,7 @@
         "Adventure"
       ],
       "name": "Alan Wake",
-      "rating": 82.15806134200125,
+      "rating": 82.15787249754861,
       "summary": "Alan Wake is a psychological horror action-adventure game developed by Remedy Entertainment. The narrative centres on Alan Wake, a bestselling thriller novelist experiencing writer's block. He travels to the small town of Bright Falls with his wife, Alice, seeking a change of environment. Shortly after their arrival, Alice vanishes under mysterious circumstances.\n\nAs Alan searches for her, he discovers pages of a thriller novel he does not recall writing. The events described in these pages begin to manifest in reality, and Alan encounters hostile supernatural entities known as the \"Taken,\" who are controlled by darkness. The gameplay involves navigating Bright Falls and using light to combat these dark forces. The storyline explores themes of reality and fiction, along with the influence of the written word.",
       "age_ratings": [
         {
@@ -74924,7 +75083,7 @@
         "Indie"
       ],
       "name": "This War of Mine",
-      "rating": 81.15414820737146,
+      "rating": 81.15402177965657,
       "summary": "In This War Of Mine you do not play as an elite soldier, rather a group of civilians trying to survive in a besieged city; struggling with lack of food, medicine and constant danger from snipers and hostile scavengers. The game provides an experience of war seen from an entirely new angle.\n\nThe pace of This War of Mine is imposed by the day and night cycle. During the day snipers outside stop you from leaving your refuge, so you need to focus on maintaining your hideout: crafting, trading and taking care of your survivors. At night, take one of your civilians on a mission to scavenge through a set of unique locations for items that will help you stay alive.\n\nMake life-and-death decisions driven by your conscience. Try to protect everybody from your shelter or sacrifice some of them for longer-term survival. During war, there are no good or bad decisions; there is only survival. The sooner you realize that, the better.",
       "age_ratings": [
         {
@@ -75053,7 +75212,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.47101933423133,
+      "rating": 82.46931497335434,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {
@@ -75324,7 +75483,7 @@
         "Arcade"
       ],
       "name": "Overcooked!",
-      "rating": 81.72394089389212,
+      "rating": 81.72377604577787,
       "summary": "Overcooked! is a co-op cooking game for 1-4 players. Working as a team, you and your fellow chefs must prepare, cook and serve up a variety of tasty orders before the baying customers storm out. Take part in an epic journey across the Onion Kingdom and tackle an increasingly challenging and bizarre gauntlet of kitchens which will push your skills of co-operation and co-ordination to the very limits.",
       "age_ratings": [
         {
@@ -76274,7 +76433,7 @@
         "Indie"
       ],
       "name": "World of Goo",
-      "rating": 83.25203573215288,
+      "rating": 83.25480505294476,
       "summary": "World of Goo is a multiple award winning physics based puzzle / construction game made entirely by two guys. Drag and drop living, squirming, talking, globs of goo to build structures, bridges, cannonballs, zeppelins, and giant tongues. The millions of Goo Balls that live in the beautiful World of Goo are curious to explore - but they don't know that they are in a game, or that they are extremely delicious. Congratulations, and good luck!",
       "age_ratings": [
         {
@@ -76765,7 +76924,7 @@
         "Indie"
       ],
       "name": "Slime Rancher",
-      "rating": 76.28316000311335,
+      "rating": 76.31549135072777,
       "summary": "Slime Rancher is a charming, first-person, sandbox experience. Play as Beatrix LeBeau: a plucky, young rancher who sets out for a life a thousand light years away from Earth on the 'Far, Far Range.' Each day will present new challenges and risky opportunities as you attempt to amass a great fortune in the business of slime ranching. Collect colorful slimes, grow crops, harvest resources, and explore the untamed wilds through the mastery of your all-purpose vacpack.",
       "age_ratings": [
         {
@@ -77243,7 +77402,7 @@
         "Indie"
       ],
       "name": "What Remains of Edith Finch",
-      "rating": 85.290677349773,
+      "rating": 85.27718299432667,
       "summary": "What Remains of Edith Finch is a collection of short stories about a cursed family in Washington State.\n\nEach story offers a chance to experience the life of a different family member with stories ranging from the early 1900s to the present day. The gameplay and tone of the stories are as varied as the family members themselves. The only constants are that each is played from a first-person perspective and that each story ends with that family member's death. It's a game about what it feels like to be humbled and astonished by the vast and unknowable world around us.\n\nYou'll follow Edith Finch as she explores the history of her family and tries to figure out why she's the last Finch left alive.",
       "age_ratings": [
         {
@@ -77523,7 +77682,7 @@
         "Indie"
       ],
       "name": "Subnautica",
-      "rating": 83.4557900362091,
+      "rating": 83.45490701476487,
       "summary": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs, volcanoes, cave systems, and more, all while trying to survive.",
       "age_ratings": [
         {
