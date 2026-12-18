@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-19T16:00:00.000Z",
+    "untilDate": "2026-12-20T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame4-2026"
+  },
+  {
+    "title": "PlateUp!",
     "fromDate": "2026-12-18T16:00:00.000Z",
     "untilDate": "2026-12-19T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame3-2026"
+    "slug": "plateup-a99631"
   },
   {
     "title": "My Time at Sandrock",

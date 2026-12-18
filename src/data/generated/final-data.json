@@ -1,11 +1,110 @@
 [
   {
     "title": "Mystery Game",
-    "fromDate": "2026-12-18T16:00:00.000Z",
-    "untilDate": "2026-12-19T16:00:00.000Z",
+    "fromDate": "2026-12-19T16:00:00.000Z",
+    "untilDate": "2026-12-20T16:00:00.000Z",
     "mysteryGame": true,
     "data": {
       "cover": "/mystery-game.png"
+    }
+  },
+  {
+    "title": "PlateUp!",
+    "fromDate": "2026-12-18T16:00:00.000Z",
+    "untilDate": "2026-12-19T16:00:00.000Z",
+    "id": 151353,
+    "data": {
+      "id": 151353,
+      "cover": "/game-images/151353_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ty9.jpg",
+      "alternative_names": [
+        {
+          "id": 116254,
+          "name": "速速上菜！"
+        }
+      ],
+      "first_release_date": "2022-08-04T00:00:00.000Z",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "name": "PlateUp!",
+      "rating": 79.73741072371135,
+      "summary": "Hectic single-player and co-op restaurant management: cook and serve your dishes, upgrade and customise your restaurants, and expand your culinary kingdom with each procedurally-generated location. Work together to cook food, deal with customers, and serve drinks - or do it all yourself!",
+      "age_ratings": [
+        {
+          "id": 167212,
+          "checksum": "dfa428b1-97f5-a886-89ed-a8d50c983bc3",
+          "organization": 6,
+          "rating_category": 28
+        },
+        {
+          "id": 167213,
+          "checksum": "ed8e232e-cbc5-53f7-12ae-b2b0376a6cc7",
+          "organization": 4,
+          "rating_category": 19
+        },
+        {
+          "id": 158868,
+          "checksum": "3bb9ae29-c1dd-4372-4517-49773ecbe2b3",
+          "organization": 2,
+          "rating_category": 8
+        },
+        {
+          "id": 167149,
+          "checksum": "ff1e135d-0491-fb63-02c5-00d16aac7a0b",
+          "organization": 5,
+          "rating_category": 23
+        },
+        {
+          "id": 162635,
+          "checksum": "4764d492-cd87-f02d-0e20-885e2b095831",
+          "organization": 1,
+          "rating_category": 3,
+          "rating_content_descriptions": [
+            1
+          ]
+        },
+        {
+          "id": 167211,
+          "checksum": "5776c09c-6c68-9920-506a-68b2692f7807",
+          "organization": 7,
+          "rating_category": 34
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://www.youtube.com/@YogscastGames"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/game/PlateUp!"
+        },
+        {
+          "url": "https://epicgames.com/p/plateup-a99631"
+        },
+        {
+          "url": "https://www.xbox.com/en-us/games/store/plateup!/9P2HHT3VS7MP"
+        },
+        {
+          "url": "https://store.playstation.com/en-us/concept/10007566"
+        },
+        {
+          "url": "https://www.nintendo.com/store/products/plateup-switch/"
+        },
+        {
+          "url": "https://x.com/plateupgame"
+        },
+        {
+          "url": "https://discord.gg/nnBmeXe63a"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1599600"
+        },
+        {
+          "url": "https://www.plateupgame.com"
+        }
+      ]
     }
   },
   {
@@ -9209,7 +9308,7 @@
         "Adventure"
       ],
       "name": "Hogwarts Legacy",
-      "rating": 81.80395749404838,
+      "rating": 81.80474355824323,
       "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
       "age_ratings": [
         {
@@ -10597,7 +10696,7 @@
         "Indie"
       ],
       "name": "Fear the Spotlight",
-      "rating": 78.31636957524216,
+      "rating": 78.33718945605654,
       "summary": "Fear the Spotlight is an atmospheric third-person horror adventure with a disturbing mystery to unravel. Sneak into school after hours with Vivian and Amy, survive a séance gone wrong, solve tactile puzzles, and, whatever you do, stay out of the spotlight…",
       "age_ratings": [
         {
@@ -10844,7 +10943,7 @@
         "Indie"
       ],
       "name": "Amnesia: The Bunker",
-      "rating": 78.74485483315495,
+      "rating": 78.7435861974858,
       "summary": "Amnesia: The Bunker is a first-person horror game set in a desolate WW1 Bunker. Face the oppressing terrors stalking the dark corridors. Search for and use the tools and weapons at your disposal, while keeping the lights on at all costs. Overcome fear, persevere, and make your way out alive.",
       "age_ratings": [
         {
@@ -18855,7 +18954,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.2935024734673,
+      "rating": 83.29311245003873,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -29814,7 +29913,7 @@
         "Adventure"
       ],
       "name": "The Evil Within 2",
-      "rating": 81.29188462620664,
+      "rating": 81.29129067237722,
       "summary": "The Evil Within 2 is the latest evolution of survival horror. Detective Sebastian Castellanos has lost it all. But when given a chance to save his daughter, he must descend once more into the nightmarish world of STEM.\n\nHorrifying threats emerge from every corner as the world twists and warps around him. Will Sebastian face adversity head on with weapons and traps, or sneak through the shadows to survive.",
       "age_ratings": [
         {
@@ -35278,7 +35377,7 @@
         "Indie"
       ],
       "name": "Call of the Sea",
-      "rating": 72.03351668923897,
+      "rating": 72.03328771876197,
       "summary": "Call of the Sea is a first-person adventure puzzle game set in the 1930's that tells the story of Norah, a woman on the trail of her missing husband's expedition. The search takes place on a strange but beautiful island in the South Pacific, filled with secrets waiting to be unearthed. It’s an otherworldly tale of mystery, adventure, and self-discovery.",
       "age_ratings": [
         {
@@ -41072,6 +41171,14 @@
         {
           "id": 200382,
           "name": "ShooterGame_BE.exe"
+        },
+        {
+          "id": 307129,
+          "name": "Ark 1"
+        },
+        {
+          "id": 307128,
+          "name": "Ark"
         }
       ],
       "first_release_date": "2017-08-27T00:00:00.000Z",
@@ -44021,6 +44128,10 @@
         {
           "id": 106254,
           "name": "바이오쇼크: 더 컬렉션"
+        },
+        {
+          "id": 307138,
+          "name": "BioShock: Legacy Collection"
         }
       ],
       "first_release_date": "2016-09-13T00:00:00.000Z",
@@ -44121,10 +44232,10 @@
           "url": "http://bioshock.wikia.com/wiki/BioShock_The_Collection"
         },
         {
-          "url": "https://store.epicgames.com/en-US/bundles/bioshock-the-collection"
+          "url": "https://store.steampowered.com/bundle/1417/BioShock_Legacy_Collection/"
         },
         {
-          "url": "https://store.steampowered.com/sub/127633"
+          "url": "https://store.epicgames.com/en-US/bundles/bioshock-the-collection"
         },
         {
           "url": "https://en.wikipedia.org/wiki/BioShock:_The_Collection"
@@ -48125,7 +48236,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.2935024734673,
+      "rating": 83.29311245003873,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -53993,7 +54104,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.2935024734673,
+      "rating": 83.29311245003873,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -64368,6 +64479,14 @@
         {
           "id": 200382,
           "name": "ShooterGame_BE.exe"
+        },
+        {
+          "id": 307129,
+          "name": "Ark 1"
+        },
+        {
+          "id": 307128,
+          "name": "Ark"
         }
       ],
       "first_release_date": "2017-08-27T00:00:00.000Z",
@@ -65002,7 +65121,7 @@
         "Adventure"
       ],
       "name": "Grand Theft Auto V",
-      "rating": 88.84039853502092,
+      "rating": 88.84015444961376,
       "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
       "age_ratings": [
         {
@@ -73157,7 +73276,7 @@
         "Adventure"
       ],
       "name": "Batman: Arkham Knight",
-      "rating": 88.32592942155384,
+      "rating": 88.32545233734908,
       "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
       "age_ratings": [
         {
