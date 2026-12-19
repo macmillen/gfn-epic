@@ -3813,7 +3813,7 @@
         "gfn": {
           "isInLibrary": null,
           "releaseDate": "2017-07-20T14:00:00+00:00",
-          "status": "PATCHING",
+          "status": "AVAILABLE",
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
@@ -94664,7 +94664,7 @@
         "gfn": {
           "isInLibrary": null,
           "releaseDate": "2019-03-15T06:00:00+00:00",
-          "status": "AVAILABLE",
+          "status": "SERVER_MAINTENANCE",
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
@@ -94697,7 +94697,7 @@
         "gfn": {
           "isInLibrary": null,
           "releaseDate": "2023-01-17T16:00:00+00:00",
-          "status": "AVAILABLE",
+          "status": "SERVER_MAINTENANCE",
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
@@ -152340,7 +152340,7 @@
         "gfn": {
           "isInLibrary": null,
           "releaseDate": "2020-05-07T18:00:00+00:00",
-          "status": "PATCHING",
+          "status": "AVAILABLE",
           "features": []
         }
       }
@@ -274721,6 +274721,11 @@
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
+              "key": "HDR_ENABLED",
+              "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValue",
               "key": "REFLEX_ENABLED",
               "value": "true"
             },
@@ -274728,6 +274733,13 @@
               "__typename": "GfnSubscriptionFeatureValue",
               "key": "RTX_ENABLED",
               "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValueList",
+              "key": "SUPPORTED_HDR_VERSION",
+              "values": [
+                "HDR"
+              ]
             }
           ]
         }
@@ -274750,6 +274762,11 @@
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
+              "key": "HDR_ENABLED",
+              "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValue",
               "key": "REFLEX_ENABLED",
               "value": "true"
             },
@@ -274757,6 +274774,13 @@
               "__typename": "GfnSubscriptionFeatureValue",
               "key": "RTX_ENABLED",
               "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValueList",
+              "key": "SUPPORTED_HDR_VERSION",
+              "values": [
+                "HDR"
+              ]
             }
           ]
         }
@@ -274779,6 +274803,11 @@
           "features": [
             {
               "__typename": "GfnSubscriptionFeatureValue",
+              "key": "HDR_ENABLED",
+              "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValue",
               "key": "REFLEX_ENABLED",
               "value": "true"
             },
@@ -274786,6 +274815,13 @@
               "__typename": "GfnSubscriptionFeatureValue",
               "key": "RTX_ENABLED",
               "value": "true"
+            },
+            {
+              "__typename": "GfnSubscriptionFeatureValueList",
+              "key": "SUPPORTED_HDR_VERSION",
+              "values": [
+                "HDR"
+              ]
             }
           ]
         }
@@ -370546,6 +370582,24 @@
     "sortName": "plateup",
     "title": "PlateUp!",
     "variants": [
+      {
+        "appStore": "EPIC",
+        "id": "109506030",
+        "publisherName": "Yogscast Games",
+        "supportedControls": [
+          "GAMEPAD",
+          "KEYBOARD",
+          "MOUSE"
+        ],
+        "shortName": "",
+        "storeUrl": "https://www.epicgames.com/store/p/plateup-a99631?utm_source=nvidia&utm_campaign=geforce_now",
+        "gfn": {
+          "isInLibrary": null,
+          "releaseDate": "2026-12-18T23:59:06+00:00",
+          "status": "AVAILABLE",
+          "features": []
+        }
+      },
       {
         "appStore": "STEAM",
         "id": "102217811",
@@ -2174262,8 +2174316,7 @@
     "supportedControls": [
       "MOUSE",
       "KEYBOARD",
-      "GAMEPAD_PARTIAL",
-      "TOUCHSCREEN"
+      "GAMEPAD_PARTIAL"
     ],
     "publisherName": "KURO GAMES",
     "sortName": "punishing_gray_raven",
@@ -2211022,14 +2211075,14 @@
       "KEYBOARD",
       "GAMEPAD"
     ],
-    "publisherName": null,
+    "publisherName": "Nexile",
     "sortName": "jump_king_quest",
     "title": "JUMP KING QUEST",
     "variants": [
       {
         "appStore": "STEAM",
         "id": "109503132",
-        "publisherName": null,
+        "publisherName": "Nexile",
         "supportedControls": [
           "MOUSE",
           "KEYBOARD",
@@ -2211411,14 +2211464,14 @@
       "KEYBOARD",
       "GAMEPAD_PARTIAL"
     ],
-    "publisherName": null,
+    "publisherName": "G Works",
     "sortName": "jibbers",
     "title": "Jibbers",
     "variants": [
       {
         "appStore": "STEAM",
         "id": "109504303",
-        "publisherName": null,
+        "publisherName": "G Works",
         "supportedControls": [
           "MOUSE",
           "KEYBOARD",
@@ -2211429,6 +2211482,78 @@
         "gfn": {
           "isInLibrary": null,
           "releaseDate": "2026-12-18T15:10:19+00:00",
+          "status": "AVAILABLE",
+          "features": []
+        }
+      }
+    ]
+  },
+  {
+    "appStore": "UNKNOWN",
+    "contentRatings": {
+      "categoryKey": "16+",
+      "type": "Unrated"
+    },
+    "genres": [
+      "ADVENTURE",
+      "CASUAL",
+      "INDIE",
+      "SIMULATION",
+      "DEMO"
+    ],
+    "id": "688c4e18-d77e-40eb-aa69-1f8ee71bd94d",
+    "images": {
+      "GAME_BOX_ART": "https://img.nvidiagrid.net/apps/688c4e18-d77e-40eb-aa69-1f8ee71bd94d/ZZ/GAME_BOX_ART_01_fc33e255-51bf-4cf4-aa01-bb4505801033.jpg",
+      "HERO_IMAGE": "https://img.nvidiagrid.net/apps/688c4e18-d77e-40eb-aa69-1f8ee71bd94d/ZZ/HERO_IMAGE_01_38247ab6-f684-44a1-834e-99ad3f36c02f.jpg",
+      "KEY_ART": "https://img.nvidiagrid.net/apps/688c4e18-d77e-40eb-aa69-1f8ee71bd94d/ZZ/KEY_ART_01_5490ea75-2a8e-4fca-b9f3-982938c21647.jpg",
+      "TV_BANNER": "https://img.nvidiagrid.net/apps/688c4e18-d77e-40eb-aa69-1f8ee71bd94d/ZZ/TV_BANNER_01_d9495978-fd43-44a2-8024-89038a0ed8f4.jpg"
+    },
+    "computedValues": {
+      "allKeywords": [
+        "Atmospheric",
+        "Automation",
+        "Base Building",
+        "Casual",
+        "Cleaning",
+        "Co-op",
+        "Cozy",
+        "Driving",
+        "First-Person",
+        "Idler",
+        "Incremental",
+        "Indie",
+        "Job Simulator",
+        "Multiplayer",
+        "Online Co-Op",
+        "Open World",
+        "Physics",
+        "Relaxing",
+        "Simulation",
+        "Singleplayer"
+      ]
+    },
+    "maxLocalPlayers": 1,
+    "supportedControls": [
+      "MOUSE",
+      "KEYBOARD"
+    ],
+    "publisherName": "Incremental Arts",
+    "sortName": "melt_antarctica_demo",
+    "title": "Melt Antarctica Demo",
+    "variants": [
+      {
+        "appStore": "STEAM",
+        "id": "109508275",
+        "publisherName": "Incremental Arts",
+        "supportedControls": [
+          "MOUSE",
+          "KEYBOARD"
+        ],
+        "shortName": "",
+        "storeUrl": "https://store.steampowered.com/app/5862280?utm_source=nvidia&utm_campaign=geforce_now",
+        "gfn": {
+          "isInLibrary": null,
+          "releaseDate": "2026-12-18T19:42:08+00:00",
           "status": "AVAILABLE",
           "features": []
         }

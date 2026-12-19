@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-20T16:00:00.000Z",
+    "untilDate": "2026-12-21T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame5-2026"
+  },
+  {
+    "title": "1000xRESIST",
     "fromDate": "2026-12-19T16:00:00.000Z",
     "untilDate": "2026-12-20T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame4-2026"
+    "slug": "1000xresist-fd0537"
   },
   {
     "title": "PlateUp!",
