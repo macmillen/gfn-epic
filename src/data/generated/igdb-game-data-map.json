@@ -1179,7 +1179,7 @@
       "Adventure"
     ],
     "name": "Grand Theft Auto V",
-    "rating": 88.84014746882397,
+    "rating": 88.83995307303672,
     "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
     "age_ratings": [
       {
@@ -3759,12 +3759,6 @@
     "summary": "The next game in the Elite series - an amazing space epic with stunning visuals, incredible gameplay, breath-taking scope and award-winning sound. All content can be enjoyed in game any mode: solo, personal invite-only group or open/MMO. Carve your own path through the richest, largest gaming sandbox ever created, a 1:1 scale representation of the Milky Way galaxy, set against a backdrop of raw anarchy, galactic powerplays and political intrigue.",
     "age_ratings": [
       {
-        "id": 126860,
-        "checksum": "cd9db4ce-f35c-2719-a415-1c1f98dea4a0",
-        "organization": 6,
-        "rating_category": 31
-      },
-      {
         "id": 126861,
         "checksum": "2b9ee246-39d2-1e11-a072-c00113a5ac99",
         "organization": 5,
@@ -3794,6 +3788,30 @@
           8,
           9
         ]
+      },
+      {
+        "id": 253896,
+        "checksum": "64996f79-775b-e85d-340a-148987267972",
+        "organization": 6,
+        "rating_category": 31,
+        "rating_content_descriptions": [
+          75,
+          83,
+          84
+        ]
+      },
+      {
+        "id": 253895,
+        "checksum": "bef6d111-dd4d-b63b-5c52-456f52bbde99",
+        "organization": 4,
+        "rating_category": 20
+      },
+      {
+        "id": 253897,
+        "synopsis": "Mild Violence, Mild Themes",
+        "checksum": "171a1b46-fd5a-866a-c97a-a1ae40458766",
+        "organization": 7,
+        "rating_category": 35
       }
     ],
     "websites": [
@@ -3832,6 +3850,9 @@
       },
       {
         "url": "https://www.instagram.com/elitedangerous"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/-/BVCDD2HK8QLQ"
       },
       {
         "url": "https://discord.gg/invite/frontierunlocked"
@@ -13882,6 +13903,9 @@
       },
       {
         "url": "https://www.epicgames.com/store/en-US/p/ironcast"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/-/BXHW4VP6RZR7"
       }
     ]
   },
@@ -28127,7 +28151,7 @@
       "Indie"
     ],
     "name": "My Time at Portia",
-    "rating": 74.72426279604858,
+    "rating": 74.71979990714064,
     "summary": "Start a new life in the enchanting town of Portia! Restore your Pa's neglected workshop to its former glory by fulfilling commissions, growing crops, raising animals, and befriending the quirky inhabitants of this charming post-apocalyptic land!",
     "age_ratings": [
       {
@@ -44823,7 +44847,7 @@
       "Arcade"
     ],
     "name": "Down in Bermuda",
-    "rating": 68.9799743352676,
+    "rating": 68.98054443333201,
     "summary": "An unnatural storm leaves an adventurous aviator stranded for decades within the infamous Bermuda. Overcome creatures of the deep and unravel the islands secrets in search of a way back home.",
     "age_ratings": [
       {
@@ -47124,7 +47148,7 @@
       "Adventure"
     ],
     "name": "Stalzone",
-    "rating": 81.94248696174105,
+    "rating": 81.97621216138242,
     "summary": "STALZONE is the extraction shooter where you don't have to start over — and the only one with a world worth belonging to. You are invited to explore the Chernobyl Exclusion Zone twisted by anomalies and divided between rival factions whose territories shape the danger around you.",
     "age_ratings": [
       {
@@ -60012,7 +60036,7 @@
   "218282": {
     "id": 218282,
     "cover": "/game-images/218282_small.jpg",
-    "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87zq.jpg",
+    "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0qq.jpg",
     "alternative_names": [
       {
         "id": 103110,
@@ -64521,6 +64545,41 @@
       },
       {
         "url": "https://store.epicgames.com/en-US/p/wildgate-2e3419"
+      }
+    ]
+  },
+  "346872": {
+    "id": 346872,
+    "cover": "/game-images/346872_small.jpg",
+    "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5gl.jpg",
+    "alternative_names": [
+      {
+        "id": 177499,
+        "name": "我在地府打麻将"
+      },
+      {
+        "id": 179766,
+        "name": "Demonic Mahjong.exe"
+      }
+    ],
+    "first_release_date": "2025-07-16T00:00:00.000Z",
+    "genres": [
+      "Strategy"
+    ],
+    "name": "Demonic Mahjong",
+    "summary": "Demonic Mahjong is a Roguelike deckbuilding game inspired by the timeless mechanics of Mahjong. Masterfully use the tiles in your hand to craft powerful combinations, reach staggering high scores, and develop strategies that are uniquely your own!",
+    "websites": [
+      {
+        "url": "https://discord.gg/kHEZrKafrF"
+      },
+      {
+        "url": "https://www.youtube.com/@DemonicMahjong"
+      },
+      {
+        "url": "https://www.youtube.com/@DemonicMahjong"
+      },
+      {
+        "url": "https://store.steampowered.com/app/3444020"
       }
     ]
   },
