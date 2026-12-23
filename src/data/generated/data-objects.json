@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-24T16:00:00.000Z",
+    "untilDate": "2026-12-25T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame9-2026"
+  },
+  {
+    "title": "Fortune Seller",
     "fromDate": "2026-12-23T16:00:00.000Z",
     "untilDate": "2026-12-24T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame8-2026"
+    "slug": "fortune-seller-218103"
   },
   {
     "title": "Dungeon Clawler",

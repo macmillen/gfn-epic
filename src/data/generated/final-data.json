@@ -1,11 +1,62 @@
 [
   {
     "title": "Mystery Game",
-    "fromDate": "2026-12-23T16:00:00.000Z",
-    "untilDate": "2026-12-24T16:00:00.000Z",
+    "fromDate": "2026-12-24T16:00:00.000Z",
+    "untilDate": "2026-12-25T16:00:00.000Z",
     "mysteryGame": true,
     "data": {
       "cover": "/mystery-game.png"
+    }
+  },
+  {
+    "title": "Fortune Seller",
+    "fromDate": "2026-12-23T16:00:00.000Z",
+    "untilDate": "2026-12-24T16:00:00.000Z",
+    "id": 361069,
+    "data": {
+      "id": 361069,
+      "cover": "/game-images/361069_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvzz.jpg",
+      "alternative_names": [
+        {
+          "id": 272041,
+          "name": "FortuneSeller-Win64-Shipping.exe"
+        }
+      ],
+      "first_release_date": "2026-04-06T00:00:00.000Z",
+      "genres": [
+        "Puzzle",
+        "Strategy",
+        "Indie"
+      ],
+      "name": "Fortune Seller",
+      "summary": "A gothic roguelike shopkeeping game where you sell antiques, read the tarot, and manage your inventory to survive crushing rent increases. Match strange customers with the relics they crave, unlock powerful cards, and gamble your way out of debt, one deal at a time.",
+      "websites": [
+        {
+          "url": "https://store.steampowered.com/app/3874000"
+        },
+        {
+          "url": "https://www.instagram.com/kiwickstudios"
+        },
+        {
+          "url": "https://discord.com/invite/asSmUHU3vH"
+        },
+        {
+          "url": "https://kiwickstudios.com/"
+        },
+        {
+          "url": "https://x.com/KiwickStudios"
+        },
+        {
+          "url": "https://youtube.com/@kiwickstudios"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/category/fortune-seller"
+        },
+        {
+          "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103"
+        }
+      ]
     }
   },
   {
@@ -37,7 +88,7 @@
         "Arcade"
       ],
       "name": "Dungeon Clawler",
-      "rating": 63.9112667834209,
+      "rating": 60.80243778567801,
       "summary": "Dungeon Clawler is a roguelike claw machine deckbuilder. Players can build their unique deck, fight enemies by grabbing weapons and items from a claw machine and find special artifacts that help them on their quest to reclaim something they lost.",
       "age_ratings": [
         {
@@ -86,6 +137,9 @@
         },
         {
           "url": "https://apps.apple.com/us/app/dungeon-clawler/id6508165149"
+        },
+        {
+          "url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f"
         },
         {
           "url": "https://www.nintendo.com/us/store/products/dungeon-clawler-switch/"
@@ -1433,7 +1487,7 @@
         "Indie"
       ],
       "name": "Agent A: A Puzzle In Disguise",
-      "rating": 76.32768858669539,
+      "rating": 76.31858429691961,
       "summary": "A suave secret agent adventure game. Your mission (should you choose to accept) is to infiltrate enemy spy Ruby La Rouge’s secret hideaway and put a stop to her evil plans!",
       "age_ratings": [
         {
@@ -2836,7 +2890,7 @@
         "Indie"
       ],
       "name": "Caravan SandWitch",
-      "rating": 75.7767899572804,
+      "rating": 75.77332723924394,
       "summary": "Embark on a journey across vast landscapes in Caravan SandWitch, a captivating narrative-driven exploration adventure game.",
       "age_ratings": [
         {
@@ -8257,7 +8311,7 @@
         "Indie"
       ],
       "name": "Viewfinder",
-      "rating": 83.92661811310609,
+      "rating": 83.92743615827365,
       "summary": "Viewfinder is a puzzle game where you can reshape the world around you by taking photos with an instant camera.",
       "age_ratings": [
         {
@@ -45742,7 +45796,7 @@
         "Indie"
       ],
       "name": "Rogue Legacy",
-      "rating": 80.82541308659628,
+      "rating": 80.85745101666745,
       "summary": "You control a family of characters one at a time, and when your character dies, you choose who his or her successor is, whether it is a barbarian son of yours who has OCD, your daughter who became a ninja even though she can't see well, an assassin who is fighting for the gays, or a miner who wants to collect gold! Traits are randomized each time upon death, leading to multiple playthroughs with 35 traits, each character will be unique.",
       "age_ratings": [
         {
@@ -63929,7 +63983,7 @@
         "Indie"
       ],
       "name": "Lifeless Planet: Premier Edition",
-      "rating": 60.91954354035398,
+      "rating": 60.92780863927313,
       "summary": "While seeking life on a distant planet, an astronaut discovers an abandoned Russian town. He suspects his mission is a hoax until a mysterious young woman saves him from a strange and deadly phenomenon... Lifeless Planet is a third-person action-adventure that features an old-school sci-fi story and spectacular environments in the spirit of classic action-adventures.\n\nAfter a hard landing on the planet, the astronaut discovers the planet that was reported to be rich with life is instead a barren wasteland. When he goes searching for his crew, he makes a more startling discovery: evidence that humans have already been to this planet years ago! When he comes upon a deserted Soviet-era Russian town, he struggles to make sense of his mission. Did his light-speed travel to the planet send him back in time? Or is this all some strange Cold War hoax?\n\nAlong the way, the astronaut meets a Russian woman, Aelita, who is somehow able to survive the hostile atmosphere of the planet. Through an unusual natural phenomenon, her skin causes the soil to glow green under her feet. The player must use these glowing tracks as a guide across the planet past treacherous and deadly threats. Is she leading him to safety... or an untimely death?\n\nLifeless Planet was inspired by Cold War era science fiction stories, posing questions about humankind's desire for space travel. What if you journeyed across the galaxy to another planet, only to find humans had already been there? What kind of person would sign up for a one-way mission, leaving behind planet Earth and everyone they've ever known and love... to go in search of an Earth-like planet?\n\nEquipped with a limited-use jet-pack and a mobile robotic arm, the player must use wits and skill to solve puzzles, unravel the mystery, and survive the Lifeless Planet!\n\nKey Features:\n\n-Explore 20 unique and atmospheric environments on a vast and treacherous planet.\n-Follow a mysterious young woman as she guides you past dangerous terrain and deadly life-forms.\n-Investigate the startling discovery of an abandoned Russian town.\n-Experience an exciting and intriguing story through rich graphics and cinematic cut-scenes.",
       "age_ratings": [
         {
