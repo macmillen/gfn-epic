@@ -1,11 +1,59 @@
 [
   {
     "title": "Mystery Game",
-    "fromDate": "2026-12-24T16:00:00.000Z",
-    "untilDate": "2026-12-25T16:00:00.000Z",
+    "fromDate": "2026-12-25T16:00:00.000Z",
+    "untilDate": "2026-12-26T16:00:00.000Z",
     "mysteryGame": true,
     "data": {
       "cover": "/mystery-game.png"
+    }
+  },
+  {
+    "title": "Sea of Stars: Sunset Edition",
+    "fromDate": "2026-12-24T16:00:00.000Z",
+    "untilDate": "2026-12-25T16:00:00.000Z",
+    "id": 419437,
+    "data": {
+      "id": 419437,
+      "cover": "/game-images/419437_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocypi.jpg",
+      "first_release_date": "2026-06-08T00:00:00.000Z",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "name": "Sea of Stars: Sunset Edition",
+      "summary": "The Sunset Edition will be the last content update for Sea of Stars. The main thing it brings to the game is a new cinematic intro, our highest budget one yet, which puts faces on heroes from the past known until now only by name. It tells the story of the tragedy they went through, and sets the stage for the adventure to come.\n\nIt's right at the start of the game, so even if you've already completed Sea of Stars, you can check it out simply by starting a new game!",
+      "age_ratings": [
+        {
+          "id": 250971,
+          "synopsis": "Mild fantasy themes and violence",
+          "checksum": "88dcc8a1-30e7-c677-d063-49cb564a03b2",
+          "organization": 7,
+          "rating_category": 35
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://store.steampowered.com/app/1244090/Sea_of_Stars_Sunset_Edition/"
+        },
+        {
+          "url": "https://seaofstarsgame.co/"
+        },
+        {
+          "url": "https://www.gog.com/en/game/sea_of_stars"
+        },
+        {
+          "url": "https://www.xbox.com/en-US/games/store/sea-of-stars/9NLLTTJZH40L"
+        },
+        {
+          "url": "https://store.playstation.com/en-us/concept/10004226"
+        },
+        {
+          "url": "https://www.nintendo.com/us/store/products/sea-of-stars-switch/"
+        }
+      ]
     }
   },
   {
@@ -3550,6 +3598,12 @@
         },
         {
           "url": "https://www.xbox.com/en-us/games/store/echo-generation-midnight-edition/9nn7m263513g"
+        },
+        {
+          "url": "https://www.facebook.com/Cococucumber/"
+        },
+        {
+          "url": "https://www.instagram.com/cococucumber/"
         },
         {
           "url": "https://store.epicgames.com/p/echo-generation-midnight-edition-069026"
@@ -14705,7 +14759,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.46931497335434,
+      "rating": 82.4693049265426,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {
@@ -27283,7 +27337,7 @@
         "Adventure"
       ],
       "name": "A Plague Tale: Innocence",
-      "rating": 80.59839293340235,
+      "rating": 80.59860696731741,
       "summary": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
       "age_ratings": [
         {
@@ -44703,7 +44757,7 @@
         "Adventure"
       ],
       "name": "Prey",
-      "rating": 78.18090330160622,
+      "rating": 78.1807987155843,
       "summary": "In Prey, you awaken aboard Talos I, a space station orbiting the moon in the year 2032. You are the key subject of an experiment meant to alter humanity forever – but things have gone terribly wrong. The space station has been overrun by hostile aliens and you are now being hunted. As you dig into the dark secrets of Talos I and your own past, you must survive using the tools found on the station, your wits, weapons, and mind-bending abilities.",
       "age_ratings": [
         {
@@ -48659,7 +48713,7 @@
         "Adventure"
       ],
       "name": "Prey",
-      "rating": 78.18090330160622,
+      "rating": 78.1807987155843,
       "summary": "In Prey, you awaken aboard Talos I, a space station orbiting the moon in the year 2032. You are the key subject of an experiment meant to alter humanity forever – but things have gone terribly wrong. The space station has been overrun by hostile aliens and you are now being hunted. As you dig into the dark secrets of Talos I and your own past, you must survive using the tools found on the station, your wits, weapons, and mind-bending abilities.",
       "age_ratings": [
         {
@@ -52842,7 +52896,7 @@
         "Adventure"
       ],
       "name": "A Plague Tale: Innocence",
-      "rating": 80.59839293340235,
+      "rating": 80.59860696731741,
       "summary": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
       "age_ratings": [
         {
@@ -58446,7 +58500,7 @@
         "Indie"
       ],
       "name": "Inside",
-      "rating": 89.08170440728037,
+      "rating": 89.08158643079256,
       "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
       "age_ratings": [
         {
@@ -74533,7 +74587,7 @@
         "Indie"
       ],
       "name": "Inside",
-      "rating": 89.08170440728037,
+      "rating": 89.08158643079256,
       "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
       "age_ratings": [
         {
@@ -75627,7 +75681,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.46931497335434,
+      "rating": 82.4693049265426,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {

@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-25T16:00:00.000Z",
+    "untilDate": "2026-12-26T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame10-2026"
+  },
+  {
+    "title": "Sea of Stars: Sunset Edition",
     "fromDate": "2026-12-24T16:00:00.000Z",
     "untilDate": "2026-12-25T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame9-2026"
+    "slug": "sea-of-stars-sunset-edition-c9cf97"
   },
   {
     "title": "Fortune Seller",
