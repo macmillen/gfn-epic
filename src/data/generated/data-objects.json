@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-26T16:00:00.000Z",
+    "untilDate": "2026-12-27T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame11-2026"
+  },
+  {
+    "title": "DEATHLOOP",
     "fromDate": "2026-12-25T16:00:00.000Z",
     "untilDate": "2026-12-26T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame10-2026"
+    "slug": "deathloop"
   },
   {
     "title": "Sea of Stars: Sunset Edition",
