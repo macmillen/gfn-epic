@@ -1,10 +1,16 @@
 [
   {
     "title": "Mystery Game",
+    "fromDate": "2026-12-27T16:00:00.000Z",
+    "untilDate": "2026-12-28T16:00:00.000Z",
+    "mysteryGame": true,
+    "slug": "holidaysale-mysterygame12-2026"
+  },
+  {
+    "title": "UNBEATABLE",
     "fromDate": "2026-12-26T16:00:00.000Z",
     "untilDate": "2026-12-27T16:00:00.000Z",
-    "mysteryGame": true,
-    "slug": "holidaysale-mysterygame11-2026"
+    "slug": "unbeatable-e0ea49"
   },
   {
     "title": "DEATHLOOP",
