@@ -386,12 +386,128 @@
     }
   },
   {
-    "title": "Mystery Game",
+    "title": "Graveyard Keeper",
     "fromDate": "2026-12-20T16:00:00.000Z",
     "untilDate": "2026-12-21T16:00:00.000Z",
-    "mysteryGame": true,
+    "gfnUrl": "https://play.geforcenow.com/games?game-id=37743947-8c43-4a97-b9e1-3421ce796a55",
+    "id": 27384,
     "data": {
-      "cover": "/mystery-game.png"
+      "id": 27384,
+      "cover": "/game-images/27384_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1w53.jpg",
+      "alternative_names": [
+        {
+          "id": 201213,
+          "name": "Graveyard Keeper.exe"
+        }
+      ],
+      "first_release_date": "2018-08-15T00:00:00.000Z",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "name": "Graveyard Keeper",
+      "rating": 74.16586520054281,
+      "summary": "Graveyard Keeper is the most inaccurate medieval cemetery management sim of the year. Build & manage your own graveyard while finding shortcuts to cut costs, expand into entertainment with witch-burning festivals, and scare nearby villagers into attending church. This is a game of capitalism and doing whatever it takes to build a thriving business.",
+      "age_ratings": [
+        {
+          "id": 40443,
+          "checksum": "f0a625dc-a92f-0152-65f2-9b169942cf2e",
+          "organization": 1,
+          "rating_category": 5,
+          "rating_content_descriptions": [
+            9,
+            38,
+            32,
+            26
+          ]
+        },
+        {
+          "id": 112726,
+          "checksum": "29ec3bf2-cf35-e852-e555-73ff28b06dc2",
+          "organization": 7,
+          "rating_category": 35
+        },
+        {
+          "id": 112727,
+          "checksum": "143eb190-7bd1-4295-c489-415cbfc67205",
+          "organization": 5,
+          "rating_category": 25,
+          "rating_content_descriptions": [
+            72
+          ]
+        },
+        {
+          "id": 195230,
+          "checksum": "26cbcb65-f088-be85-227c-1326c81256ab",
+          "organization": 4,
+          "rating_category": 20
+        },
+        {
+          "id": 195229,
+          "checksum": "7dcc3a04-5e0f-b2ab-a3c8-9b6d12b9b98e",
+          "organization": 2,
+          "rating_category": 11,
+          "rating_content_descriptions": [
+            52
+          ]
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://store.playstation.com/en-us/concept/231092"
+        },
+        {
+          "url": "https://reddit.com/r/graveyardkeeper"
+        },
+        {
+          "url": "https://www.gog.com/game/graveyard_keeper"
+        },
+        {
+          "url": "https://x.com/LazyBearGames"
+        },
+        {
+          "url": "https://www.xbox.com/en-us/games/store/graveyard-keeper/C11GZGMKRTCV"
+        },
+        {
+          "url": "https://www.nintendo.com/games/detail/graveyard-keeper-switch/"
+        },
+        {
+          "url": "https://www.youtube.com/@tinyBuildGAMES"
+        },
+        {
+          "url": "https://discord.gg/invite/8DvBupC"
+        },
+        {
+          "url": "http://graveyardkeeper.com"
+        },
+        {
+          "url": "https://graveyardkeeper.fandom.com/wiki/Graveyard_Keeper_Wiki"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/game/Graveyard%20Keeper"
+        },
+        {
+          "url": "https://store.steampowered.com/app/599140"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.tinybuild.graveyardkeeper&hl=en&gl=US"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/graveyard-keeper/id1461238719"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Graveyard_Keeper"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/graveyard-keeper/id1461238719"
+        },
+        {
+          "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116"
+        }
+      ]
     }
   },
   {
@@ -11428,7 +11544,7 @@
         "Indie"
       ],
       "name": "Amnesia: The Bunker",
-      "rating": 78.7435861974858,
+      "rating": 78.74322161000751,
       "summary": "Amnesia: The Bunker is a first-person horror game set in a desolate WW1 Bunker. Face the oppressing terrors stalking the dark corridors. Search for and use the tools and weapons at your disposal, while keeping the lights on at all costs. Overcome fear, persevere, and make your way out alive.",
       "age_ratings": [
         {
@@ -12550,7 +12666,7 @@
         "Indie"
       ],
       "name": "Machinarium",
-      "rating": 84.72900241156948,
+      "rating": 84.70461973748411,
       "summary": "Machinarium is award-winning independent adventure game developed by the makers of Samorost and Botanicula. A little robot who’s been thrown out to the scrap yard behind the city must return and confront the Black Cap Brotherhood and save his robot-girl friend.",
       "age_ratings": [
         {
@@ -14899,7 +15015,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.4693049265426,
+      "rating": 82.46922130591777,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {
@@ -15053,7 +15169,7 @@
         "Adventure"
       ],
       "name": "Tiny Tina's Wonderlands",
-      "rating": 73.26055836902862,
+      "rating": 73.25997311144823,
       "summary": "Embark on an epic adventure full of whimsy, wonder, and high-powered weaponry! Bullets, magic, and broadswords collide across this chaotic fantasy world brought to life by the unpredictable Tiny Tina.",
       "age_ratings": [
         {
@@ -16556,7 +16672,7 @@
         "Indie"
       ],
       "name": "Cat Quest",
-      "rating": 76.50396028985563,
+      "rating": 76.49965726967226,
       "summary": "Cat Quest is a 2D open world RPG with the exploration of Skyrim, but set in the visual style of an overworld. This is a fantasy world that asks the question of how different it would be if cats lived in it instead of humans!\nGo to places like the Catpital where the Lion King rules, or experience delicacies like the catnip pie! Talk to the locals, some already on their 7th or 8th lives(what? not all cats have nine lives y'know), and go on a catventure through a world you've never seen before!",
       "age_ratings": [
         {
@@ -19442,7 +19558,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29311245003873,
+      "rating": 83.29329631755017,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -20415,7 +20531,7 @@
         "Arcade"
       ],
       "name": "Brotato",
-      "rating": 73.47444591661407,
+      "rating": 73.49275805701987,
       "summary": "Brotato is a top-down arena shooter roguelite where you play a potato wielding up to 6 weapons at a time to fight off hordes of aliens.",
       "age_ratings": [
         {
@@ -28173,7 +28289,7 @@
         "Indie"
       ],
       "name": "Cat Quest",
-      "rating": 76.50396028985563,
+      "rating": 76.49965726967226,
       "summary": "Cat Quest is a 2D open world RPG with the exploration of Skyrim, but set in the visual style of an overworld. This is a fantasy world that asks the question of how different it would be if cats lived in it instead of humans!\nGo to places like the Catpital where the Lion King rules, or experience delicacies like the catnip pie! Talk to the locals, some already on their 7th or 8th lives(what? not all cats have nine lives y'know), and go on a catventure through a world you've never seen before!",
       "age_ratings": [
         {
@@ -35203,7 +35319,7 @@
         "Adventure"
       ],
       "name": "Dying Light",
-      "rating": 75.78955427913995,
+      "rating": 75.78972736056716,
       "summary": "Dying Light is a first-person, action survival horror game set in a vast and dangerous open world. During the day, players traverse an expansive urban environment overrun by a vicious outbreak, scavenging the world for supplies and crafting weapons to defend against the growing infected population. At night, the hunter becomes the hunted, as the infected become aggressive and more dangerous. Most frightening are the predators which only appear after sundown. Players must use everything in their power to survive until the morning’s first light.",
       "age_ratings": [
         {
@@ -38715,7 +38831,7 @@
         "Adventure"
       ],
       "name": "Wolfenstein: The New Order",
-      "rating": 79.44551378990103,
+      "rating": 79.44550505403552,
       "summary": "Wolfenstein: The New Order is an action-adventure shooter game played from a first-person perspective. It is the semi-sequel to 2009's Wolfenstein, however utilizes very little from the game and drops any direct references to veil or supernatural.\n\nTo progress through the story, the player battle enemies throughout levels. The game utilizes a health system in which players' health is divided into separate sections that regenerate; if an entire section is lost, the player must use a health pack to replenish the missing health. In combat, a cover system can be used as assistance against enemies. The player have the ability to lean around, over, and under cover, which can be used as a tactical advantage during shootouts and stealth levels. The game gives the player a wide variety of weapon options—they can be found on the ground, retrieved from dead enemies, or removed from their stationary position and carried around.",
       "age_ratings": [
         {
@@ -44478,7 +44594,7 @@
         "Adventure"
       ],
       "name": "Wolfenstein: The New Order",
-      "rating": 79.44551378990103,
+      "rating": 79.44550505403552,
       "summary": "Wolfenstein: The New Order is an action-adventure shooter game played from a first-person perspective. It is the semi-sequel to 2009's Wolfenstein, however utilizes very little from the game and drops any direct references to veil or supernatural.\n\nTo progress through the story, the player battle enemies throughout levels. The game utilizes a health system in which players' health is divided into separate sections that regenerate; if an entire section is lost, the player must use a health pack to replenish the missing health. In combat, a cover system can be used as assistance against enemies. The player have the ability to lean around, over, and under cover, which can be used as a tactical advantage during shootouts and stealth levels. The game gives the player a wide variety of weapon options—they can be found on the ground, retrieved from dead enemies, or removed from their stationary position and carried around.",
       "age_ratings": [
         {
@@ -48714,7 +48830,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29311245003873,
+      "rating": 83.29329631755017,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -54573,7 +54689,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.29311245003873,
+      "rating": 83.29329631755017,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -55382,7 +55498,7 @@
         "Adventure"
       ],
       "name": "Alien: Isolation",
-      "rating": 85.46496019570343,
+      "rating": 85.46509462155475,
       "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
       "age_ratings": [
         {
@@ -59032,7 +59148,7 @@
         "Adventure"
       ],
       "name": "Alien: Isolation",
-      "rating": 85.46496019570343,
+      "rating": 85.46509462155475,
       "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
       "age_ratings": [
         {
@@ -61087,7 +61203,7 @@
         "Indie"
       ],
       "name": "Amnesia: A Machine for Pigs",
-      "rating": 69.92455272680019,
+      "rating": 69.92398797058046,
       "summary": "From the creators of Amnesia: The Dark Descent and Dear Esther comes a new first-person horrorgame that will drag you to the depths of greed power and madness. It will bury its snout into your ribs and it will eat your heart.",
       "age_ratings": [
         {
@@ -61098,6 +61214,17 @@
           "rating_content_descriptions": [
             69,
             70
+          ]
+        },
+        {
+          "id": 254302,
+          "checksum": "427d7d9e-a5f7-8078-54bf-fd1f016077e2",
+          "organization": 1,
+          "rating_category": 5,
+          "rating_content_descriptions": [
+            3,
+            11,
+            29
           ]
         }
       ],
@@ -65611,7 +65738,7 @@
         "Adventure"
       ],
       "name": "Grand Theft Auto V",
-      "rating": 88.83987501905497,
+      "rating": 88.83977405313229,
       "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
       "age_ratings": [
         {
@@ -65984,7 +66111,7 @@
         "Indie"
       ],
       "name": "Amnesia: The Dark Descent",
-      "rating": 83.41576830800356,
+      "rating": 83.41591904932343,
       "summary": "Amnesia: The Dark Descent is a survival horror video game by Frictional Games. The game features a protagonist named Daniel exploring a dark and foreboding castle, while trying to maintain his sanity by avoiding monsters and other terrifying obstructions. The game was critically well received.",
       "age_ratings": [
         {
@@ -68459,7 +68586,7 @@
         "Adventure"
       ],
       "name": "Assassin's Creed Syndicate",
-      "rating": 73.30064740212316,
+      "rating": 73.30098691932696,
       "summary": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victorian London using parkour, carriages, a rope launcher, and gang warfare mechanics. The city is divided into boroughs that players liberate from enemy control by completing missions and building their own street gang, the Rooks. Weapons include brass knuckles, revolvers, cane-swords, and kukri knives, all of which can be upgraded.",
       "age_ratings": [
         {
@@ -73766,7 +73893,7 @@
         "Adventure"
       ],
       "name": "Batman: Arkham Knight",
-      "rating": 88.32545233734908,
+      "rating": 88.32552533223574,
       "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
       "age_ratings": [
         {
@@ -75821,7 +75948,7 @@
         "Indie"
       ],
       "name": "Limbo",
-      "rating": 82.4693049265426,
+      "rating": 82.46922130591777,
       "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
       "age_ratings": [
         {
