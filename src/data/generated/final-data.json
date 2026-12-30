@@ -1,11 +1,130 @@
 [
   {
     "title": "Mystery Game",
-    "fromDate": "2026-12-30T16:00:00.000Z",
-    "untilDate": "2026-12-31T16:00:00.000Z",
+    "fromDate": "2026-12-31T16:00:00.000Z",
+    "untilDate": "2027-01-07T16:00:00.000Z",
     "mysteryGame": true,
     "data": {
       "cover": "/mystery-game.png"
+    }
+  },
+  {
+    "title": "Another Crab's Treasure",
+    "fromDate": "2026-12-30T16:00:00.000Z",
+    "untilDate": "2026-12-31T16:00:00.000Z",
+    "id": 200903,
+    "data": {
+      "id": 200903,
+      "cover": "/game-images/200903_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6mrs.jpg",
+      "alternative_names": [
+        {
+          "id": 220622,
+          "name": "AnotherCrabsTreasure.exe"
+        }
+      ],
+      "first_release_date": "2024-04-25T00:00:00.000Z",
+      "genres": [
+        "Platform",
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "name": "Another Crab's Treasure",
+      "rating": 78.63335177767433,
+      "summary": "Another Crab’s Treasure is a soulslike adventure set in a crumbling underwater world plagued by a mysterious curse. As Kril the hermit crab, you’ll need to wear the trash around you as shells to withstand attacks from enemies many times your size. Embark on an epic treasure hunt to buy back your repossessed shell, and discover the dark secrets behind the polluted ocean.",
+      "age_ratings": [
+        {
+          "id": 175377,
+          "checksum": "f2152248-3f49-2ade-94b8-afec064542f2",
+          "organization": 6,
+          "rating_category": 29
+        },
+        {
+          "id": 71565,
+          "checksum": "541df131-a5b4-9b6d-6a3a-ca62abc761b0",
+          "organization": 1,
+          "rating_category": 5,
+          "rating_content_descriptions": [
+            3,
+            7,
+            11,
+            29,
+            28
+          ]
+        },
+        {
+          "id": 175380,
+          "checksum": "0fee8223-af1c-e91c-17e9-c3921d6cf499",
+          "organization": 4,
+          "rating_category": 20
+        },
+        {
+          "id": 175378,
+          "checksum": "a3593dd0-774c-c2d0-939f-5fb39b69f76e",
+          "organization": 5,
+          "rating_category": 25,
+          "rating_content_descriptions": [
+            72
+          ]
+        },
+        {
+          "id": 175376,
+          "checksum": "7f44e37d-5f95-bea6-c8fe-dd9e2bb63052",
+          "organization": 7,
+          "rating_category": 36
+        },
+        {
+          "id": 175379,
+          "checksum": "d4354b08-5708-1d59-e5fa-0ba7f704ad85",
+          "organization": 2,
+          "rating_category": 10,
+          "rating_content_descriptions": [
+            50
+          ]
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://store.playstation.com/en-us/concept/10009923"
+        },
+        {
+          "url": "https://www.nintendo.com/store/products/another-crabs-treasure-switch/"
+        },
+        {
+          "url": "https://www.xbox.com/en-us/games/store/another-crab's-treasure/9P97ZTRTH25W"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1887840/Another_Crabs_Treasure"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/game/Another%20Crab%27s%20Treasure"
+        },
+        {
+          "url": "https://www.instagram.com/aggrocrab/"
+        },
+        {
+          "url": "https://youtube.com/@aggrocrabgames"
+        },
+        {
+          "url": "https://discord.gg/invite/aggrocrab"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Another_Crab's_Treasure"
+        },
+        {
+          "url": "https://aggrocrab.com/"
+        },
+        {
+          "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46"
+        },
+        {
+          "url": "https://x.com/AggroCrabGames"
+        },
+        {
+          "url": "https://bsky.app/profile/aggrocrabgames.bsky.social"
+        }
+      ]
     }
   },
   {
@@ -979,7 +1098,7 @@
         "Indie"
       ],
       "name": "1000xResist",
-      "rating": 86.339029522718,
+      "rating": 86.31600957346336,
       "summary": "1000xRESIST is a thrilling sci-fi adventure. The year is unknown, and a disease spread by an alien invasion keeps you underground. You are Watcher. You dutifully fulfil your purpose in serving the ALLMOTHER, until the day you discover a shocking secret that changes everything. The game blends visual novel, walking simulator, and third-person exploration as you navigate nonlinear memories and unravel the mystery of what really happened—and what’s still being kept from you.",
       "age_ratings": [
         {
@@ -15977,7 +16096,7 @@
         "Indie"
       ],
       "name": "Sifu",
-      "rating": 80.419366737723,
+      "rating": 80.52030352194168,
       "summary": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
       "age_ratings": [
         {
@@ -19248,7 +19367,7 @@
         "Indie"
       ],
       "name": "Sifu",
-      "rating": 80.419366737723,
+      "rating": 80.52030352194168,
       "summary": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
       "age_ratings": [
         {
@@ -75996,7 +76115,7 @@
         "Adventure"
       ],
       "name": "Alan Wake",
-      "rating": 82.15797199707946,
+      "rating": 82.15764628657912,
       "summary": "Alan Wake is a psychological horror action-adventure game developed by Remedy Entertainment. The narrative centres on Alan Wake, a bestselling thriller novelist experiencing writer's block. He travels to the small town of Bright Falls with his wife, Alice, seeking a change of environment. Shortly after their arrival, Alice vanishes under mysterious circumstances.\n\nAs Alan searches for her, he discovers pages of a thriller novel he does not recall writing. The events described in these pages begin to manifest in reality, and Alan encounters hostile supernatural entities known as the \"Taken,\" who are controlled by darkness. The gameplay involves navigating Bright Falls and using light to combat these dark forces. The storyline explores themes of reality and fiction, along with the influence of the written word.",
       "age_ratings": [
         {
@@ -78585,7 +78704,7 @@
         "Indie"
       ],
       "name": "What Remains of Edith Finch",
-      "rating": 85.27693745261712,
+      "rating": 85.27670223921487,
       "summary": "What Remains of Edith Finch is a collection of short stories about a cursed family in Washington State.\n\nEach story offers a chance to experience the life of a different family member with stories ranging from the early 1900s to the present day. The gameplay and tone of the stories are as varied as the family members themselves. The only constants are that each is played from a first-person perspective and that each story ends with that family member's death. It's a game about what it feels like to be humbled and astonished by the vast and unknowable world around us.\n\nYou'll follow Edith Finch as she explores the history of her family and tries to figure out why she's the last Finch left alive.",
       "age_ratings": [
         {
