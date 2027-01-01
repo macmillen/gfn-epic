@@ -1,11 +1,137 @@
 [
   {
-    "title": "Mystery Game",
+    "title": "Payday 3",
     "fromDate": "2026-12-31T16:00:00.000Z",
     "untilDate": "2027-01-07T16:00:00.000Z",
-    "mysteryGame": true,
+    "gfnUrl": "https://play.geforcenow.com/games?game-id=239bc48a-68bb-4a0c-9a6b-0dbf07588a58",
+    "id": 27270,
     "data": {
-      "cover": "/mystery-game.png"
+      "id": 27270,
+      "cover": "/game-images/27270_small.jpg",
+      "coverBig": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyyo.jpg",
+      "alternative_names": [
+        {
+          "id": 133406,
+          "name": "PAYDAY 3"
+        }
+      ],
+      "first_release_date": "2023-09-21T00:00:00.000Z",
+      "genres": [
+        "Shooter"
+      ],
+      "name": "Payday 3",
+      "rating": 61.93240800739105,
+      "summary": "PAYDAY 3 is a 1-to-4 player co-op FPS and the ultimate heist fantasy, set in the most iconic city in the world. Gone without a trace or through a hail of bullets. Either way, you're getting out with the prize.",
+      "age_ratings": [
+        {
+          "id": 153547,
+          "checksum": "df0161d3-dc06-c515-2e95-76b3083ff79b",
+          "organization": 6,
+          "rating_category": 33
+        },
+        {
+          "id": 153546,
+          "checksum": "09f4325a-53d4-e7dc-e077-bfdfa4136837",
+          "organization": 3,
+          "rating_category": 17,
+          "rating_content_descriptions": [
+            65,
+            61
+          ]
+        },
+        {
+          "id": 142164,
+          "checksum": "44442b98-953e-8c65-3445-49705fe65074",
+          "organization": 4,
+          "rating_category": 22
+        },
+        {
+          "id": 142165,
+          "checksum": "ac767ae3-28a1-f1bb-82b3-eecaa6cf27dd",
+          "organization": 1,
+          "rating_category": 6,
+          "rating_content_descriptions": [
+            21,
+            8,
+            3,
+            10
+          ]
+        },
+        {
+          "id": 153544,
+          "checksum": "6658beac-e1f0-9325-647c-5186b13c0a06",
+          "organization": 7,
+          "rating_category": 37
+        },
+        {
+          "id": 153545,
+          "checksum": "51bf8f90-11e0-b99f-9f3e-0bce2788b26f",
+          "organization": 2,
+          "rating_category": 12,
+          "rating_content_descriptions": [
+            50
+          ]
+        },
+        {
+          "id": 148981,
+          "checksum": "c73535c6-86fb-4a42-16db-b4000ec297d1",
+          "organization": 5,
+          "rating_category": 26,
+          "rating_content_descriptions": [
+            69,
+            71,
+            72,
+            73
+          ]
+        }
+      ],
+      "websites": [
+        {
+          "url": "https://store.playstation.com/en-us/concept/10007263"
+        },
+        {
+          "url": "https://www.xbox.com/en-us/games/store/payday-3/9NPZVDCH73SX"
+        },
+        {
+          "url": "https://www.facebook.com/PaydayGameOfficial"
+        },
+        {
+          "url": "https://www.instagram.com/paydaygame/"
+        },
+        {
+          "url": "https://bsky.app/profile/paydaythegame.com"
+        },
+        {
+          "url": "https://payday.fandom.com/wiki/PAYDAY_3"
+        },
+        {
+          "url": "https://www.reddit.com/r/paydaytheheist/"
+        },
+        {
+          "url": "https://www.youtube.com/@PAYDAYGame"
+        },
+        {
+          "url": "https://www.paydaythegame.com/payday3/"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/category/payday-3"
+        },
+        {
+          "url": "https://discord.gg/invite/paydaygame"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1272080"
+        },
+        {
+          "url": "https://store.epicgames.com/p/payday-3"
+        },
+        {
+          "url": "https://x.com/paydaygame/"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Payday_3"
+        }
+      ]
     }
   },
   {
@@ -31,7 +157,7 @@
         "Indie"
       ],
       "name": "Another Crab's Treasure",
-      "rating": 78.63335177767433,
+      "rating": 78.63517429107,
       "summary": "Another Crab’s Treasure is a soulslike adventure set in a crumbling underwater world plagued by a mysterious curse. As Kril the hermit crab, you’ll need to wear the trash around you as shells to withstand attacks from enemies many times your size. Embark on an epic treasure hunt to buy back your repossessed shell, and discover the dark secrets behind the polluted ocean.",
       "age_ratings": [
         {
@@ -131,6 +257,7 @@
     "title": "The Survivalists",
     "fromDate": "2026-12-29T16:00:00.000Z",
     "untilDate": "2026-12-30T16:00:00.000Z",
+    "gfnUrl": "https://play.geforcenow.com/games?game-id=3bb1d553-040f-4180-bb93-802b9eaad4ce",
     "id": 127305,
     "data": {
       "id": 127305,
@@ -701,6 +828,7 @@
     "title": "Sea of Stars: Sunset Edition",
     "fromDate": "2026-12-24T16:00:00.000Z",
     "untilDate": "2026-12-25T16:00:00.000Z",
+    "gfnUrl": "https://play.geforcenow.com/games?game-id=8334c305-2d41-4de6-89c1-beacbcddb16c",
     "id": 419437,
     "data": {
       "id": 419437,
@@ -1192,7 +1320,7 @@
         "Indie"
       ],
       "name": "PlateUp!",
-      "rating": 79.73741072371135,
+      "rating": 78.99849681991095,
       "summary": "Hectic single-player and co-op restaurant management: cook and serve your dishes, upgrade and customise your restaurants, and expand your culinary kingdom with each procedurally-generated location. Work together to cook food, deal with customers, and serve drinks - or do it all yourself!",
       "age_ratings": [
         {
@@ -1925,7 +2053,7 @@
         "Indie"
       ],
       "name": "Sorry We're Closed",
-      "rating": 68.96985890396806,
+      "rating": 68.05180006136655,
       "summary": "Sorry We're Closed is a nostalgic single player survival horror game with rich lore and character interactions that allow multiple endings. Following the end days of Michelle, explore unsettling locations using the environment to hide and survive. Use your demon gun to defend in first person.",
       "age_ratings": [
         {
@@ -3208,7 +3336,7 @@
         "Indie"
       ],
       "name": "Astral Ascent",
-      "rating": 90.91885653186233,
+      "rating": 90.91837956697509,
       "summary": "Choose one of four heroes and explore the Garden, an astral prison guarded by 12 powerful mystical bosses: the Zodiacs. Challenge them with dozens of unique spells and faithful friends by your side to unfold the story of this platform roguelite with lightning fast combat.",
       "age_ratings": [
         {
@@ -10065,7 +10193,7 @@
         "Indie"
       ],
       "name": "Sorry We're Closed",
-      "rating": 68.96985890396806,
+      "rating": 68.05180006136655,
       "summary": "Sorry We're Closed is a nostalgic single player survival horror game with rich lore and character interactions that allow multiple endings. Following the end days of Michelle, explore unsettling locations using the environment to hide and survive. Use your demon gun to defend in first person.",
       "age_ratings": [
         {
@@ -10476,7 +10604,7 @@
         "Adventure"
       ],
       "name": "Hogwarts Legacy",
-      "rating": 81.80501019009148,
+      "rating": 81.80500709442683,
       "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
       "age_ratings": [
         {
@@ -13887,7 +14015,7 @@
         "Arcade"
       ],
       "name": "Road Redemption",
-      "rating": 69.27481653313363,
+      "rating": 67.8451152188089,
       "summary": "Lead your motorcycle gang on an epic journey across the country in this brutal driving combat adventure. Earn money by completing races, assassinations, robberies, and other challenges in your path. As you collect loot, you'll upgrade your character, your bike, and your weapons.",
       "age_ratings": [
         {
@@ -16096,7 +16224,7 @@
         "Indie"
       ],
       "name": "Sifu",
-      "rating": 80.52030352194168,
+      "rating": 80.52160230850603,
       "summary": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
       "age_ratings": [
         {
@@ -17595,7 +17723,7 @@
         "Indie"
       ],
       "name": "Mortal Shell",
-      "rating": 72.48478592877477,
+      "rating": 72.484645738009,
       "summary": "Mortal Shell is a ruthless and deep action-RPG that tests your sanity and resilience in a shattered world. Your adversaries spare no mercy, with survival demanding superior awareness, precision and instincts. Possess lost warriors, track down hidden sanctums of the devout, and face formidable foes.\n\n\"Awakening as an empty vessel, you will enter into a shattered and twisted world where the remains of humanity wither and rot. Implored to do the bidding of the mysterious “Dark Father”, you must traverse this tattered landscape and track down hidden sanctums of devout followers. There, in Mortal Shell’s most hallowed grounds, you must overcome formidable foes and harvest the sacred glands. You won’t be truly alone when the dead litter your path: Scattered across this land are the remnant anima of lost warriors who can be inhabited to gain their unique abilities and knowledge of weapons. The Dark Father is desperate for you to complete your task — but to what end?\n\nDiscover “Shells” to Suit Your Playstyle - The lost remains of defeated warriors are yours to unearth. Awaken these Mortal Shells, occupy their bodies and significantly widen your understanding of different forms of combat. Inhabit a Shell that best fits your style and utilizes their own unique mastery of skills and weapon\nupgrades.\n\nIron Sharpens Iron - Combat is strategic and deliberate. Survival demands superior awareness, precision and instincts. You must commit your sword only when an opportunity opens. Calculate your parries to unleash devastating counterblows.\n\nNon-linear Campaign - Draw your own path across marsh-infested lowlands, through a gargantuan cathedral of obsidian rock, and into an ancient crypt frozen into the crest of a mountain.\n\nDeep Upgrade Paths - The stronger your connection to each Mortal Shell grows, the better you can harness their innate talents. Craft unique upgrades, sharpen your blade with acid, and study dark arcane abilities that imbue your attacks with supernatural devastation.\n\nFace Haunting Foes - Your path is guarded by desperate adversaries, devoted to inscrutable gods. Behold creatures both pitiable and grotesque, but do not let fear halt your journey. Muster your courage and face them down.\n\nDeveloped by AAA Veterans - Mortal Shell has been developed by a coalition of seasoned veterans with an unbridled passion for the soulslike genre.\"",
       "age_ratings": [
         {
@@ -18158,7 +18286,7 @@
         "Strategy"
       ],
       "name": "F1 Manager 2024",
-      "rating": 77.95105927078187,
+      "rating": 77.10801005169533,
       "summary": "Lead your team to glory in F1 Manager 2024. A new Formula 1 season has arrived, packed with 24 races, new cars, new Team Principals and an updated F1 Sprint race format. Start your career at one of 10 official F1 teams or create your own for the very first time.",
       "age_ratings": [
         {
@@ -19228,7 +19356,7 @@
         "Adventure"
       ],
       "name": "Kingdom Come: Deliverance",
-      "rating": 76.1027952518715,
+      "rating": 76.10334715763284,
       "summary": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices. Explore castles, forests, villages and other realistic settings in medieval Bohemia!",
       "age_ratings": [
         {
@@ -19367,7 +19495,7 @@
         "Indie"
       ],
       "name": "Sifu",
-      "rating": 80.52030352194168,
+      "rating": 80.52160230850603,
       "summary": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
       "age_ratings": [
         {
@@ -20125,7 +20253,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.25429548279477,
+      "rating": 83.25427196697882,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -20264,7 +20392,7 @@
         "Indie"
       ],
       "name": "Dredge",
-      "rating": 83.19011690854771,
+      "rating": 83.1791959303796,
       "summary": "Dredge is a fishing adventure with a sinister undercurrent. Sell your catch, upgrade your vessel and dredge the depths for long-buried relics. Explore the stories of the strange locals and discover why some things are best left forgotten.\nCaptain your fishing trawler across a collection of remote islands, each with its own inhabitants to meet, wildlife to discover, and stories to unearth.",
       "age_ratings": [
         {
@@ -20971,7 +21099,7 @@
         "Adventure"
       ],
       "name": "LEGO Star Wars: The Skywalker Saga",
-      "rating": 81.15367920070476,
+      "rating": 81.15039124334163,
       "summary": "Lego Star Wars: The Skywalker Saga is a third-person action-adventure with an open world hub. Unlike previous Lego games in which players had to advance through the story in a linear order, players can now choose to start the game from any of the main Skywalker Saga episodes and complete them in any order they wish. Each episode has their own hub filled with planets featured prominently in each respective film that can be visited and explored. Each episode will have five story missions each, a total of 45 levels.\n\nCombat has also been revamped, such as lightsaber fights now involving a variety of combos with light attacks, heavy attacks, and Force moves, and blaster characters having an over-the-shoulder camera angle featured in many third-person shooter games.\n\nRandom encounters will also happen in the game's hub. For example, an Imperial Star Destroyer will suddenly jump out of hyperspace and send a fleet of TIE Fighters after the player. Players can choose to engage in dogfights with them or continue onward to progress the story. The game will have more than 200 playable characters, though TT Games has said that number will change.",
       "age_ratings": [
         {
@@ -24818,7 +24946,7 @@
         "Tactical"
       ],
       "name": "Marvel's Midnight Suns",
-      "rating": 80.28074338092637,
+      "rating": 80.28577552399022,
       "summary": "Marvel's Midnight Suns is a tactical role-playing game developed by Firaxis Games and published by 2K Games. The game is set in the Marvel Universe and features a blend of strategy, role-playing, and card-based combat mechanics.\n\nIn the game, players take on the role of \"The Hunter,\" a customisable original character, and lead a team of Marvel superheroes. The story revolves around battling the demonic forces of Lilith, the Mother of Demons, who has been resurrected by the nefarious group Hydra.\n\nThe gameplay involves strategic, turn-based combat, where players use a deck of ability cards to perform attacks, skills, and buffs. Between missions, players can explore the Abbey, the game's hub area, where they can interact with other heroes, upgrade abilities, and make decisions that affect the story and character relationships.",
       "age_ratings": [
         {
@@ -27539,7 +27667,7 @@
         "Visual Novel"
       ],
       "name": "Doki Doki Literature Club Plus!",
-      "rating": 82.44856850831528,
+      "rating": 82.44758720657924,
       "summary": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
       "age_ratings": [
         {
@@ -32104,7 +32232,7 @@
         "Indie"
       ],
       "name": "911 Operator",
-      "rating": 73.03616839792224,
+      "rating": 73.709034370546,
       "summary": "911 Operator is a game about the difficult work of people that manage emergency lines and services. Main task is to answer incoming calls and to react properly - give first aid instructions, advise, dispatch correct number of firemen / police / ambulances, or sometimes just ignore the call.",
       "age_ratings": [
         {
@@ -33800,7 +33928,7 @@
         "Indie"
       ],
       "name": "Grime",
-      "rating": 87.307401470521,
+      "rating": 87.30509407156177,
       "summary": "Explore a surreal world obsessed with proportions and anatomy, in this 2.5D Metroidvania action RPG, where you will find out what you're made of... and break everything else apart.",
       "age_ratings": [
         {
@@ -34036,7 +34164,7 @@
         "Adventure"
       ],
       "name": "TheHunter: Call of the Wild",
-      "rating": 71.51236487469323,
+      "rating": 71.50898138740013,
       "summary": "Never before have you experienced a hunting game like theHunter: Call of the Wild. Plunge into an atmospheric open world, teeming with life: from the majestic true-to-life animals to the rustling of leaves above you as you stalk your prey. You can decide to hunt on your own or join up and hunt together with friends. Just remember, you are not just a visitor in this world, you are a living and breathing part of it. As you finally spot the majestic crown of your first red deer through the brush, the feeling is indescribable.",
       "age_ratings": [
         {
@@ -34497,9 +34625,6 @@
           "url": "https://en.wikipedia.org/wiki/Payday_2"
         },
         {
-          "url": "https://www.twitch.tv/directory/game/Payday%202"
-        },
-        {
           "url": "https://www.nintendo.com/games/detail/payday-2-switch/"
         },
         {
@@ -34518,9 +34643,6 @@
           "url": "https://www.youtube.com/@PAYDAYGame"
         },
         {
-          "url": "https://twitter.com/PAYDAYGame"
-        },
-        {
           "url": "https://www.paydaythegame.com/"
         },
         {
@@ -34534,6 +34656,12 @@
         },
         {
           "url": "https://store.epicgames.com/p/payday-2-c66369"
+        },
+        {
+          "url": "https://www.twitch.tv/directory/category/payday-2"
+        },
+        {
+          "url": "https://x.com/PAYDAYGame"
         }
       ]
     }
@@ -38175,7 +38303,7 @@
         "Indie"
       ],
       "name": "Mortal Shell",
-      "rating": 72.48478592877477,
+      "rating": 72.484645738009,
       "summary": "Mortal Shell is a ruthless and deep action-RPG that tests your sanity and resilience in a shattered world. Your adversaries spare no mercy, with survival demanding superior awareness, precision and instincts. Possess lost warriors, track down hidden sanctums of the devout, and face formidable foes.\n\n\"Awakening as an empty vessel, you will enter into a shattered and twisted world where the remains of humanity wither and rot. Implored to do the bidding of the mysterious “Dark Father”, you must traverse this tattered landscape and track down hidden sanctums of devout followers. There, in Mortal Shell’s most hallowed grounds, you must overcome formidable foes and harvest the sacred glands. You won’t be truly alone when the dead litter your path: Scattered across this land are the remnant anima of lost warriors who can be inhabited to gain their unique abilities and knowledge of weapons. The Dark Father is desperate for you to complete your task — but to what end?\n\nDiscover “Shells” to Suit Your Playstyle - The lost remains of defeated warriors are yours to unearth. Awaken these Mortal Shells, occupy their bodies and significantly widen your understanding of different forms of combat. Inhabit a Shell that best fits your style and utilizes their own unique mastery of skills and weapon\nupgrades.\n\nIron Sharpens Iron - Combat is strategic and deliberate. Survival demands superior awareness, precision and instincts. You must commit your sword only when an opportunity opens. Calculate your parries to unleash devastating counterblows.\n\nNon-linear Campaign - Draw your own path across marsh-infested lowlands, through a gargantuan cathedral of obsidian rock, and into an ancient crypt frozen into the crest of a mountain.\n\nDeep Upgrade Paths - The stronger your connection to each Mortal Shell grows, the better you can harness their innate talents. Craft unique upgrades, sharpen your blade with acid, and study dark arcane abilities that imbue your attacks with supernatural devastation.\n\nFace Haunting Foes - Your path is guarded by desperate adversaries, devoted to inscrutable gods. Behold creatures both pitiable and grotesque, but do not let fear halt your journey. Muster your courage and face them down.\n\nDeveloped by AAA Veterans - Mortal Shell has been developed by a coalition of seasoned veterans with an unbridled passion for the soulslike genre.\"",
       "age_ratings": [
         {
@@ -41671,7 +41799,7 @@
         "Indie"
       ],
       "name": "Darkwood",
-      "rating": 80.78677421760784,
+      "rating": 80.78456951527032,
       "summary": "Darkwood is a unforgiving survival horror with a procedurally generated, open world. By blending RPG, roguelike and adventure elements together with a challenging difficulty, Darkwood aims to please players craving for a deep and rewarding experience.\n\nThe fear of unknown is powerful. Your senses will be deceived by Darkwood's surreal terrors. No answer will be given to you for free, yet somewhere in the woods lies the truth, an explanation to what has happened in this godforsaken place.\n\nBy day, explore the randomly generated woods, scavenge for materials and weapons, discover secrets, solve mysteries and talk, trade with or kill the various inhabitants of Darkwood. By night, return to your hideout, barricade, set up traps and hide or defend yourself from the horrors that lurk in the dark.",
       "age_ratings": [
         {
@@ -46797,7 +46925,7 @@
         "Indie"
       ],
       "name": "The Vanishing of Ethan Carter",
-      "rating": 78.72803822313287,
+      "rating": 78.6785147615895,
       "summary": "In The Vanishing of Ethan Carter, you play as Paul Prospero, an occult detective who receives a disturbing letter from Ethan Carter and realizes that the boy is in grave danger. When Paul arrives in Ethan's home of Red Creek Valley, he realizes things are even worse than he imagined. Ethan has vanished in the wake of a brutal murder, which Paul comes to see might not be the only murder to investigate. Using both regular and supernatural detective skills, Paul must figure out what happened to the missing boy.",
       "age_ratings": [
         {
@@ -49397,7 +49525,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.25429548279477,
+      "rating": 83.25427196697882,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -50247,7 +50375,7 @@
         "Indie"
       ],
       "name": "The Vanishing of Ethan Carter",
-      "rating": 78.72803822313287,
+      "rating": 78.6785147615895,
       "summary": "In The Vanishing of Ethan Carter, you play as Paul Prospero, an occult detective who receives a disturbing letter from Ethan Carter and realizes that the boy is in grave danger. When Paul arrives in Ethan's home of Red Creek Valley, he realizes things are even worse than he imagined. Ethan has vanished in the wake of a brutal murder, which Paul comes to see might not be the only murder to investigate. Using both regular and supernatural detective skills, Paul must figure out what happened to the missing boy.",
       "age_ratings": [
         {
@@ -50379,7 +50507,7 @@
         "Adventure"
       ],
       "name": "Remnant: From the Ashes",
-      "rating": 76.47909376290384,
+      "rating": 76.47775040906765,
       "summary": "The world is in ruins. Only a remnant of mankind remains, hunted to near extinction by horrors from another world. As one of the few survivors left, you will venture into portals to fantastic realms to gather the resources and firepower needed to fight back and retake what was lost.\n\nRemnant: From the Ashes is a third-person survival-action game set in a post-apocalyptic world overrun by mythical creatures. The game provides players and up to three of their friends with a unique, customizable gameplay experience filled with intense shooting and melee combat, gear and weapon crafting, character progression and dynamically-generated levels that offer an infinite number of ways to explore and take on deadly monsters and epic bosses.",
       "age_ratings": [
         {
@@ -50960,7 +51088,7 @@
         "Strategy"
       ],
       "name": "Dead by Daylight",
-      "rating": 68.85177472808297,
+      "rating": 68.8517593906904,
       "summary": "Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits. Pick a side and step into a world of tension and terror with horror gaming's best asymmetrical multiplayer.\n\nSurvivors play in third-person and have the advantage of better situational awareness. The Killer plays in first-person and is more focused on their prey.\n\nThe Survivors' goal in each encounter is to escape the Killing Ground without getting caught by the Killer - something that sounds easier than it is, especially when the environment changes every time you play.",
       "age_ratings": [
         {
@@ -51220,7 +51348,7 @@
         "Adventure"
       ],
       "name": "TheHunter: Call of the Wild",
-      "rating": 71.51236487469323,
+      "rating": 71.50898138740013,
       "summary": "Never before have you experienced a hunting game like theHunter: Call of the Wild. Plunge into an atmospheric open world, teeming with life: from the majestic true-to-life animals to the rustling of leaves above you as you stalk your prey. You can decide to hunt on your own or join up and hunt together with friends. Just remember, you are not just a visitor in this world, you are a living and breathing part of it. As you finally spot the majestic crown of your first red deer through the brush, the feeling is indescribable.",
       "age_ratings": [
         {
@@ -55256,7 +55384,7 @@
         "Adventure"
       ],
       "name": "Control",
-      "rating": 83.25429548279477,
+      "rating": 83.25427196697882,
       "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
       "age_ratings": [
         {
@@ -59322,7 +59450,7 @@
         "Indie"
       ],
       "name": "Inside",
-      "rating": 89.08158591746482,
+      "rating": 89.08192587519972,
       "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
       "age_ratings": [
         {
@@ -59944,7 +60072,7 @@
         "Indie"
       ],
       "name": "The Long Dark",
-      "rating": 78.90945779324012,
+      "rating": 78.90896839196785,
       "summary": "Welcome to The Long Dark, the innovative exploration-survival experience Wired magazine calls \"the pinnacle of an entire genre\". The game is a thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore an expansive frozen wilderness in the aftermath of a geomagnetic disaster. There are no zombies but only you, the cold, and all the threats Mother Nature can muster.",
       "age_ratings": [
         {
@@ -60711,7 +60839,7 @@
         "Adventure"
       ],
       "name": "Elite: Dangerous",
-      "rating": 80.9714296854821,
+      "rating": 80.9714061651948,
       "summary": "The next game in the Elite series - an amazing space epic with stunning visuals, incredible gameplay, breath-taking scope and award-winning sound. All content can be enjoyed in game any mode: solo, personal invite-only group or open/MMO. Carve your own path through the richest, largest gaming sandbox ever created, a 1:1 scale representation of the Milky Way galaxy, set against a backdrop of raw anarchy, galactic powerplays and political intrigue.",
       "age_ratings": [
         {
@@ -62668,7 +62796,7 @@
         "Strategy"
       ],
       "name": "Railway Empire",
-      "rating": 81.69152485880574,
+      "rating": 80.88971809354334,
       "summary": "In Railway Empire, you will create an elaborate and wide-ranging rail network, purchase over 40 different trains modelled in extraordinary detail, and buy or build railway stations, maintenance buildings, factories and tourist attractions to keep your travel network ahead of the competition. You'll also need to hire and manage your workforce if you want to ensure an efficient train service, whilst also develop over 300 technologies ranging from mechanical improvements to the trains themselves to workplace infrastructures and advanced amenities as you progress through five eras of technological innovations.",
       "age_ratings": [
         {
@@ -63559,7 +63687,7 @@
         "Arcade"
       ],
       "name": "Enter the Gungeon",
-      "rating": 79.38729489312263,
+      "rating": 79.38783611311135,
       "summary": "Enter the Gungeon is a top-down bullet hell roguelike where players take control of one of several characters known as Gungeoneers and fight their way through the procedurally generated floors of the Gungeon. Combat revolves around shooting bullet-shaped enemies with an extensive arsenal of both conventional and exotic firearms, while using dodge rolls, table flips, and environmental cover to avoid dense patterns of projectiles. The game features permadeath, meaning all items and weapons are lost upon dying, and players must start again from the first floor. Between runs, a hub area called the Breach allows players to unlock new items and interact with non-player characters.",
       "age_ratings": [
         {
@@ -63716,7 +63844,7 @@
         "Adventure"
       ],
       "name": "Remnant: From the Ashes",
-      "rating": 76.47909376290384,
+      "rating": 76.47775040906765,
       "summary": "The world is in ruins. Only a remnant of mankind remains, hunted to near extinction by horrors from another world. As one of the few survivors left, you will venture into portals to fantastic realms to gather the resources and firepower needed to fight back and retake what was lost.\n\nRemnant: From the Ashes is a third-person survival-action game set in a post-apocalyptic world overrun by mythical creatures. The game provides players and up to three of their friends with a unique, customizable gameplay experience filled with intense shooting and melee combat, gear and weapon crafting, character progression and dynamically-generated levels that offer an infinite number of ways to explore and take on deadly monsters and epic bosses.",
       "age_ratings": [
         {
@@ -66304,7 +66432,7 @@
         "Adventure"
       ],
       "name": "Grand Theft Auto V",
-      "rating": 88.83956174986585,
+      "rating": 88.83965334263083,
       "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
       "age_ratings": [
         {
@@ -68225,7 +68353,7 @@
         "Adventure"
       ],
       "name": "Watch Dogs",
-      "rating": 77.10000757855633,
+      "rating": 77.10015141886623,
       "summary": "Set in Chicago, where a central network of computers connects everyone and everything, Watch Dogs explores the impact of technology within our society. Using the city as your weapon, you will embark on a personal mission to inflict your own brand of justice. Chicago's overarching network is known as the Central Operating System (ctOS), and it controls almost all of the city's technology and information - including key data on all of the city's residents.",
       "age_ratings": [
         {
@@ -68493,7 +68621,7 @@
         "Indie"
       ],
       "name": "A Short Hike",
-      "rating": 75.38676340709628,
+      "rating": 75.38854258362349,
       "summary": "A Short Hike is an exploration adventure game set in Hawk Peak Provincial Park. Players control Claire, a young bird who sets out to reach the summit of Hawk Peak while waiting for an important phone call.\n\nThe game allows players to climb, glide and explore the park at their own pace, meeting other visitors, completing small tasks and collecting items that improve Claire’s movement.",
       "age_ratings": [
         {
@@ -68731,7 +68859,7 @@
         "Arcade"
       ],
       "name": "Gonner",
-      "rating": 76.36949606417915,
+      "rating": 76.3748450152863,
       "summary": "\"Gonner is a tough as hell procedurally-generated 2D platformer with roguelike elements, following the largely misunderstood and altruistic Ikk on a journey to cheer up his only friend in this world—a giant landbound whale named Sally—by searching for just the right trinket in the deep and dark places nearby.\n\nWith Death as his mentor, supplying both a multitude of abilities and arsenal for Ikk to use, Ikk traverses an ever-changing land full of unwieldy creatures who don’t appreciate his trespassing or his friend Sally. Several different environments, arduous bosses, hidden secrets, multiple endings, and more await Ikk on his journey to make one person happy even if it kills him—which it certainly will.\"",
       "age_ratings": [
         {
@@ -69152,7 +69280,7 @@
         "Adventure"
       ],
       "name": "Assassin's Creed Syndicate",
-      "rating": 73.30098691932696,
+      "rating": 73.30084699861659,
       "summary": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victorian London using parkour, carriages, a rope launcher, and gang warfare mechanics. The city is divided into boroughs that players liberate from enemy control by completing missions and building their own street gang, the Rooks. Weapons include brass knuckles, revolvers, cane-swords, and kukri knives, all of which can be upgraded.",
       "age_ratings": [
         {
@@ -69370,7 +69498,7 @@
         "Adventure"
       ],
       "name": "Kingdom Come: Deliverance",
-      "rating": 76.1027952518715,
+      "rating": 76.10334715763284,
       "summary": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices. Explore castles, forests, villages and other realistic settings in medieval Bohemia!",
       "age_ratings": [
         {
@@ -70988,7 +71116,7 @@
         "Indie"
       ],
       "name": "Hyper Light Drifter",
-      "rating": 84.61728396514346,
+      "rating": 84.6183986687634,
       "summary": "Echoes of a dark and violent past resonate throughout a savage land, steeped in treasure and blood. Hyper Light Drifter is an action adventure RPG in the vein of the best 16­-bit classics, with modernized mechanics and designs on a much grander scale.",
       "age_ratings": [
         {
@@ -71469,7 +71597,7 @@
         "Arcade"
       ],
       "name": "Ape Out",
-      "rating": 79.23844298412361,
+      "rating": 79.2395742438463,
       "summary": "Ape Out is a wildly intense and colorfully stylized smash ‘em up about primal escape, rhythmic violence, and frenetic jazz. Build up nearly unstoppable momentum and use your captors as both weapons and shields to crush everyone on your procedurally generated path to freedom.",
       "age_ratings": [
         {
@@ -75420,7 +75548,7 @@
         "Indie"
       ],
       "name": "Inside",
-      "rating": 89.08158591746482,
+      "rating": 89.08192587519972,
       "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
       "age_ratings": [
         {
@@ -75656,7 +75784,7 @@
         "Indie"
       ],
       "name": "Hyper Light Drifter",
-      "rating": 84.61728396514346,
+      "rating": 84.6183986687634,
       "summary": "Echoes of a dark and violent past resonate throughout a savage land, steeped in treasure and blood. Hyper Light Drifter is an action adventure RPG in the vein of the best 16­-bit classics, with modernized mechanics and designs on a much grander scale.",
       "age_ratings": [
         {
@@ -77096,7 +77224,7 @@
         "Arcade"
       ],
       "name": "Enter the Gungeon",
-      "rating": 79.38729489312263,
+      "rating": 79.38783611311135,
       "summary": "Enter the Gungeon is a top-down bullet hell roguelike where players take control of one of several characters known as Gungeoneers and fight their way through the procedurally generated floors of the Gungeon. Combat revolves around shooting bullet-shaped enemies with an extensive arsenal of both conventional and exotic firearms, while using dodge rolls, table flips, and environmental cover to avoid dense patterns of projectiles. The game features permadeath, meaning all items and weapons are lost upon dying, and players must start again from the first floor. Between runs, a hub area called the Breach allows players to unlock new items and interact with non-player characters.",
       "age_ratings": [
         {
@@ -77846,7 +77974,7 @@
         "Indie"
       ],
       "name": "Transistor",
-      "rating": 83.98758895232051,
+      "rating": 83.98804619401051,
       "summary": "Transistor is an action role-playing game presented from an isometric perspective. Players control Red, a singer in the city of Cloudbank, as she wields a greatsword-like weapon called the Transistor against robotic enemies known as the Process. Combat can be played in real-time or paused using a planning mode called Turn(), which allows queuing actions for execution in a burst. Powers called Functions can be equipped in active slots, used as upgrades to augment other Functions, or placed in passive slots for persistent effects. With 16 total Functions available, the system encourages experimentation with different combinations across multiple playthroughs.",
       "age_ratings": [
         {
